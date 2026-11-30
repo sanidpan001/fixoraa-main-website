@@ -399,6 +399,8 @@ export const niches: Niche[] = [
       { name: "ScantoPDF", slug: "scantopdf", url: "https://pdf.fixoraa.tech/scantopdf/", blurb: "Scan documents to PDF with your camera — free" },
       { name: "PDFtoArchive", slug: "pdftoa", url: "https://pdf.fixoraa.tech/pdftoa/", blurb: "Convert PDF to PDF/A for long-term archiving — free" },
       { name: "OCRPDF", slug: "ocrpdf", url: "https://pdf.fixoraa.tech/ocrpdf/", blurb: "OCR scanned PDFs and images into searchable PDFs — free" },
+      { name: "ImagePeel", slug: "pdfimageextract", url: "https://pdf.fixoraa.tech/pdfimageextract/", blurb: "Extract embedded images from a PDF at full quality — no upload, files stay on your device" },
+      { name: "ClearMark", slug: "pdfwatermarkremover", url: "https://pdf.fixoraa.tech/pdfwatermarkremover/", blurb: "Remove layered watermarks from a PDF — annotations and stamp layers, in your browser" },
       { name: "WordBridge", slug: "wordbridge", url: "https://pdf.fixoraa.tech/wordbridge/", blurb: "Convert PDF to an editable Word document" },
       { name: "TwinPeek", slug: "twinpeek", url: "https://pdf.fixoraa.tech/twinpeek/", blurb: "Compare two PDFs & highlight what changed" },
       { name: "TrimPage", slug: "trimpage", url: "https://pdf.fixoraa.tech/trimpage/", blurb: "Crop PDF pages & trim white margins" },
@@ -1939,6 +1941,8 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "pdfimageextract": "2026-11-30",
+  "pdfwatermarkremover": "2026-11-30",
   "countdown": "2026-11-30",
   "vitamindcalc": "2026-11-30",
   "notetaker": "2026-11-30",
