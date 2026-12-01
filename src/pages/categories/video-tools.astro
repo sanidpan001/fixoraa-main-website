@@ -1,0 +1,114 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { niches } from '../../lib/tools-data';
+import SubcatBrowser from '../../components/SubcatBrowser.astro';
+import ToolSearchBox from '../../components/ToolSearchBox.astro';
+
+const niche = niches.find((n) => n.slug === 'video-tools');
+const gridTools = niche.tools.slice(0, 100);
+const title = "Video Tools — Convert, Compress, Trim & Make GIFs for Free | Fixoraa";
+const description = "Convert, compress, trim, resize and mute videos, turn clips into GIFs and extract audio with free tools that run in your browser. No signup, no watermark, no uploads.";
+const faqs = [
+  { q: "Are these video tools really free, or do features unlock later?", a: "Really free. Every tool in this category works fully without payment — no trial countdown, no premium tier holding the useful settings back, and no watermark stamped on your finished video. Open the tool, do the job, download the result; that is the entire deal, for as many files as you need." },
+  { q: "Do my videos get uploaded to a server?", a: "No. Every tool here runs a video engine right inside your browser, so the file never leaves your device. That makes them comfortable for family videos, client footage and anything else you would rather not hand to a stranger's server. There is also no account and no sign-in, so nothing you do here is tied to your identity." },
+  { q: "How large a video can I process?", a: "Files under about 500 MB work best. Because everything runs on your own device, a very large or very long video can take a few minutes and a fair amount of memory — that is the honest trade-off for never uploading anything. If a huge file struggles, compressing it first, or trimming the part you need, almost always gets the job done." },
+  { q: "Which formats can I convert between?", a: "MP4, MOV, WebM, MKV and AVI videos in nearly every direction, plus GIF to and from video, animated WebP, and audio extraction to MP3, WAV, M4A, OGG and FLAC. There are also dedicated converters for M4A and AAC audio files, including an iPhone ringtone maker." },
+  { q: "Will converting or compressing damage my original file?", a: "No. Every tool produces a new, processed file for you to download; the original on your device is never modified. Where a conversion can simply re-wrap the existing streams without re-encoding, the tool says so and keeps 100% of the quality — and where a step loses something, like subtitles dropped during compression, the tool states it honestly before you start." },
+];
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+---
+<Layout title={title} description={description}>
+<script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />
+<main class="mx-auto max-w-3xl px-4 py-10 sm:py-14">
+  <div class="text-center mb-10">
+    <span class="inline-block text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full text-white bg-gradient-to-r from-[#FF5A5F] via-[#F43F8E] to-[#9333EA] mb-4">Category Guide</span>
+    <h1 class="text-4xl sm:text-5xl font-black tracking-tight text-neutral-900">Video <span class="bg-gradient-to-r from-[#FF5A5F] via-[#F43F8E] to-[#9333EA] bg-clip-text text-transparent">Tools</span></h1>
+    <p class="mt-4 text-lg text-neutral-600">{niche.tagline}</p>
+    <p class="mt-2 text-neutral-500 text-sm">{niche.tools.length} free tools · No signup · No watermark</p>
+  </div>
+
+  <div class="mb-10"><ToolSearchBox /></div>
+
+  <SubcatBrowser category={niche.slug} />
+
+  <article class="space-y-6 text-neutral-700 leading-relaxed">
+    <p class="text-lg text-neutral-800">
+      A video usually arrives in the wrong shape — and that is precisely the problem. The iPhone clip will not play on the office laptop, the screen recording is far too large for WhatsApp, the one funny moment is buried inside a ten-minute file, and the wedding video is in a format nothing seems to open anymore. This category is Fixoraa's workshop for those moments: tools to convert, compress, trim, resize and mute videos, turn clips into GIFs, and pull the audio out as MP3 or WAV. There is nothing to install and no account to create; you open the tool, hand it your file, and download the fixed version — and because the engine runs in your browser, the file itself never leaves your device.
+    </p>
+    <p>
+      The visitors here are just as varied. Students compress lecture recordings until a stubborn course portal accepts the upload. Creators trim the dead air off the start of a clip, slow a moment down, and turn the best three seconds into a GIF. Office workers rescue dashcam and CCTV footage from old AVI files and turn a meeting recording's sound into an MP3 they can actually share. Families convert camcorder tapes and phone videos into formats modern TVs will play, and podcasters peel clean WAV audio out of video interviews. What all of them share is a deadline, and very little patience for software that demands an account — or an upload of a private video — before it will lift a finger.
+    </p>
+
+    <h2 class="text-2xl font-black text-neutral-900 pt-8">When do you need a video tool?</h2>
+    <p>
+      Most video problems announce themselves in one of five ways:
+    </p>
+    <ul class="list-disc pl-6 space-y-2">
+      <li><strong class="text-neutral-900">It will not play</strong> — an MKV, AVI or WebM file that the player, editor or TV refuses to open, and needs converting to MP4 or MOV.</li>
+      <li><strong class="text-neutral-900">The file is too big</strong> — an email, chat app or portal rejects it, and it needs to shrink without turning into a blurry mess.</li>
+      <li><strong class="text-neutral-900">You need just a moment</strong> — one scene out of a long recording, trimmed cleanly, or turned into a GIF or animated WebP.</li>
+      <li><strong class="text-neutral-900">It is the wrong shape or sound</strong> — a landscape clip that must become vertical for a reel, audio that needs removing, or a speed that needs changing.</li>
+      <li><strong class="text-neutral-900">You only want the sound</strong> — a song, lecture or interview trapped inside a video, waiting to become an MP3, WAV or ringtone.</li>
+    </ul>
+
+    <h2 class="text-2xl font-black text-neutral-900 pt-8">Start with these favourites</h2>
+    <p>
+      Six tools handle the great majority of visits to this category:
+    </p>
+    <p>
+      <a href="https://video.fixoraa.tech/videocompress/" class="font-semibold text-[#9333EA] hover:underline">VideoSlim</a> is the answer when size is the problem: it compresses MP4, MOV and WebM with clear quality presets, so you can aim for the limit a portal or chat app demands instead of hoping a generic squeeze is enough.
+    </p>
+    <p>
+      For the format that plays everywhere, <a href="https://video.fixoraa.tech/mkvtomp4/" class="font-semibold text-[#9333EA] hover:underline">MkvLab</a> converts MKV to MP4 with a fast remux that keeps 100% of the quality — and its sibling converters cover MOV, AVI and WebM in every direction the same way.
+    </p>
+    <p>
+      When you need just a moment, <a href="https://video.fixoraa.tech/videotrim/" class="font-semibold text-[#9333EA] hover:underline">TrimReel</a> cuts videos two ways: a fast keyframe cut when seconds matter, or a frame-accurate precise cut when the edit has to land exactly.
+    </p>
+    <p>
+      The internet runs on short loops, and <a href="https://video.fixoraa.tech/videotogif/" class="font-semibold text-[#9333EA] hover:underline">GifReel</a> turns any MP4, WebM or MOV clip into an animated GIF with your choice of start point, length, size and frame rate — no watermark, ever.
+    </p>
+    <p>
+      Sometimes the picture is the least important part. <a href="https://video.fixoraa.tech/videoaudio/" class="font-semibold text-[#9333EA] hover:underline">AudioPeel</a> extracts a video's sound as MP3, WAV or M4A, and the dedicated peelers go further — MP4 to OGG, AAC to FLAC, even a 30-second iPhone ringtone maker.
+    </p>
+    <p>
+      And when the action itself is too fast or too slow, <a href="https://video.fixoraa.tech/videospeed/" class="font-semibold text-[#9333EA] hover:underline">SpeedReel</a> changes playback speed from 0.25× slow motion to 4× timelapse, with the audio pitch-corrected so voices still sound human.
+    </p>
+
+    <h2 class="text-2xl font-black text-neutral-900 pt-8">How to choose the right one</h2>
+    <p>
+      Choose from the result you need. If the content is fine and only the container is wrong — it will not play, or it is too big — a converter or the compressor is the answer, and a lossless re-wrap beats a re-encode whenever the tool offers one. If the video itself must change, look at the editing tools: trim, resize, mute, speed. And if a job needs several steps, do them in order — convert to a friendly format first, edit second, compress last. Everything here is free and your original is never touched, so work on the result and experiment until it is right.
+    </p>
+
+    <h2 class="text-2xl font-black text-neutral-900 pt-8">Every tool in this category</h2>
+    <div class="grid gap-3 sm:grid-cols-2 !mt-4">
+      {gridTools.map((t) => (
+        <a href={t.url} target="_blank" rel="noopener" class="block rounded-2xl border border-neutral-200 bg-white p-4 hover:shadow-md transition-all">
+          <span class="font-bold text-neutral-900">{t.name}</span>
+          <p class="mt-1 text-sm text-neutral-600">{t.blurb}</p>
+        </a>
+      ))}
+    </div>
+    <p class="!mt-6 text-center">
+      <a href={`/tools/${niche.slug}/`} class="inline-block rounded-full bg-ink px-6 py-3 text-sm font-bold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg">Browse all {niche.tools.length} tools →</a>
+    </p>
+
+    <h2 class="text-2xl font-black text-neutral-900 pt-8">Frequently asked questions</h2>
+    <div class="space-y-3 !mt-4">
+      {faqs.map((f) => (
+        <details class="rounded-2xl border border-neutral-200 bg-white p-5">
+          <summary class="cursor-pointer font-bold text-neutral-900">{f.q}</summary>
+          <p class="mt-2 text-neutral-600">{f.a}</p>
+        </details>
+      ))}
+    </div>
+
+    <p>
+      These tools are one shelf in a library of 1,800+ free tools that Fixoraa's solo founder keeps growing, with new additions landing regularly. Explore the rest in the <a href="/tools" class="font-semibold text-[#9333EA] hover:underline">tools directory</a> — and if your exact video problem has no tool yet, describe it on <a href="/request-tool" class="font-semibold text-[#9333EA] hover:underline">Request a Tool</a>. Many of the utilities above exist because somebody asked.
+    </p>
+  </article>
+</main>
+</Layout>
