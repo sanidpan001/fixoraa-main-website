@@ -440,6 +440,29 @@ const pageDescription =
     url: 'https://fixoraa.tech',
     description: pageDescription,
   })} />
+
+  <!-- Structured data: Organization -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': 'https://fixoraa.tech/#organization',
+    name: 'Fixoraa',
+    alternateName: ['Fixoraa Tech', 'Fixora'],
+    url: 'https://fixoraa.tech',
+    logo: 'https://fixoraa.tech/fixoraa-logo.png',
+    description: pageDescription,
+    email: 'official@fixoraa.tech',
+    foundingDate: '2026-09',
+    founder: {
+      '@type': 'Person',
+      name: 'Sandipan Ghosh',
+      jobTitle: 'Founder & CEO',
+    },
+    sameAs: [
+      'https://www.crunchbase.com/organization/fixoraa',
+      'https://www.indiehackers.com/product/fixoraa',
+    ],
+  })} />
 </Layout>
 
 <!-- ══════════ LANDING PAGE SCRIPTS ══════════ -->
