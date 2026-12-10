@@ -292,7 +292,7 @@ const pageDescription =
         {
           niches.map((niche, i) => (
             <a
-              href="/tools"
+              href={`/categories/${niche.slug}/`}
               class="stagger-card card-lift group relative overflow-hidden rounded-3xl border border-ink/10 bg-white p-6 shadow-sm hover:shadow-xl"
             >
               <span
