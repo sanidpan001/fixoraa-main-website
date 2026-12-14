@@ -2093,6 +2093,16 @@ export const niches: Niche[] = [
       { name: "RefiMath", slug: "refinancecalculator", url: "https://calculators.fixoraa.tech/refinancecalculator/", blurb: "Refinance calculator \u2014 break-even and total cost" },
       { name: "DownPay", slug: "downpaymentcalculator", url: "https://calculators.fixoraa.tech/downpaymentcalculator/", blurb: "Down payment calculator with PMI threshold" },
       { name: "EquityHome", slug: "homeequityloancalculator", url: "https://calculators.fixoraa.tech/homeequityloancalculator/", blurb: "Home equity loan calculator \u2014 equity and max borrow" },
+      { name: "HelocMath", slug: "heloccalculator", url: "https://calculators.fixoraa.tech/heloccalculator/", blurb: "HELOC calculator \u2014 draw and repayment payments" },
+      { name: "FhaMath", slug: "fhaloancalculator", url: "https://calculators.fixoraa.tech/fhaloancalculator/", blurb: "FHA loan calculator with MIP estimate" },
+      { name: "VaMath", slug: "vamortgagecalculator", url: "https://calculators.fixoraa.tech/vamortgagecalculator/", blurb: "VA mortgage calculator with funding fee" },
+      { name: "BoatLoan", slug: "boatloancalculator", url: "https://calculators.fixoraa.tech/boatloancalculator/", blurb: "Boat loan calculator \u2014 payment and total interest" },
+      { name: "BizLoan", slug: "businessloancalculator", url: "https://calculators.fixoraa.tech/businessloancalculator/", blurb: "Business loan calculator \u2014 payment and total cost" },
+      { name: "EstateMath", slug: "realestatecalculator", url: "https://calculators.fixoraa.tech/realestatecalculator/", blurb: "Real estate calculator \u2014 cap rate, cash flow and ROI" },
+      { name: "RentalMath", slug: "rentalpropertycalculator", url: "https://calculators.fixoraa.tech/rentalpropertycalculator/", blurb: "Rental property calculator \u2014 cash flow and cash-on-cash" },
+      { name: "Payback", slug: "paybackperiodcalculator", url: "https://calculators.fixoraa.tech/paybackperiodcalculator/", blurb: "Payback period calculator \u2014 simple and discounted" },
+      { name: "AvgReturn", slug: "averagereturncalculator", url: "https://calculators.fixoraa.tech/averagereturncalculator/", blurb: "Average return calculator \u2014 arithmetic vs geometric" },
+      { name: "CashOrRate", slug: "cashbackorlowinterestcalculator", url: "https://calculators.fixoraa.tech/cashbackorlowinterestcalculator/", blurb: "Cash back or low interest calculator" },
     ],
   },
 ];
@@ -2136,6 +2146,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "heloccalculator": "2026-12-14",
+  "fhaloancalculator": "2026-12-14",
+  "vamortgagecalculator": "2026-12-14",
+  "boatloancalculator": "2026-12-14",
+  "businessloancalculator": "2026-12-14",
+  "realestatecalculator": "2026-12-14",
+  "rentalpropertycalculator": "2026-12-14",
+  "paybackperiodcalculator": "2026-12-14",
+  "averagereturncalculator": "2026-12-14",
+  "cashbackorlowinterestcalculator": "2026-12-14",
   "presentvaluecalculator": "2026-12-14",
   "futurevaluecalculator": "2026-12-14",
   "interestratecalculator": "2026-12-14",
