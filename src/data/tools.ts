@@ -2073,6 +2073,16 @@ export const niches: Niche[] = [
       { name: "SciNote", slug: "scientificnotationcalculator", url: "https://calculators.fixoraa.tech/scientificnotationcalculator/", blurb: "Scientific notation calculator \u2014 convert and compute" },
       { name: "RoundIt", slug: "roundingcalculator", url: "https://calculators.fixoraa.tech/roundingcalculator/", blurb: "Rounding calculator \u2014 decimal places and significant figures" },
       { name: "BinCalc", slug: "binarycalculator", url: "https://calculators.fixoraa.tech/binarycalculator/", blurb: "Binary calculator \u2014 arithmetic and base conversions" },
+      { name: "HexCalc", slug: "hexcalculator", url: "https://calculators.fixoraa.tech/hexcalculator/", blurb: "Hex calculator \u2014 arithmetic and base conversions" },
+      { name: "LogLab", slug: "logcalculator", url: "https://calculators.fixoraa.tech/logcalculator/", blurb: "Log calculator \u2014 any base, ln and antilog" },
+      { name: "RootCalc", slug: "rootcalculator", url: "https://calculators.fixoraa.tech/rootcalculator/", blurb: "Root calculator \u2014 nth root and radical simplification" },
+      { name: "MatrixLab", slug: "matrixcalculator", url: "https://calculators.fixoraa.tech/matrixcalculator/", blurb: "Matrix calculator \u2014 determinant, inverse and operations" },
+      { name: "PValue", slug: "pvaluecalculator", url: "https://calculators.fixoraa.tech/pvaluecalculator/", blurb: "P-value calculator \u2014 z, t, chi-square and F" },
+      { name: "SalesTax", slug: "salestaxcalculator", url: "https://calculators.fixoraa.tech/salestaxcalculator/", blurb: "Sales tax calculator \u2014 add or remove tax" },
+      { name: "CdNest", slug: "cdcalculator", url: "https://calculators.fixoraa.tech/cdcalculator/", blurb: "CD calculator \u2014 APY, maturity and penalty estimate" },
+      { name: "BondYield", slug: "bondcalculator", url: "https://calculators.fixoraa.tech/bondcalculator/", blurb: "Bond calculator \u2014 price, current yield and YTM" },
+      { name: "AprMath", slug: "aprcalculator", url: "https://calculators.fixoraa.tech/aprcalculator/", blurb: "APR calculator \u2014 true cost with fees" },
+      { name: "Commish", slug: "commissioncalculator", url: "https://calculators.fixoraa.tech/commissioncalculator/", blurb: "Commission calculator \u2014 tiers, quota and split" },
     ],
   },
 ];
@@ -2116,6 +2126,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "hexcalculator": "2026-12-14",
+  "logcalculator": "2026-12-14",
+  "rootcalculator": "2026-12-14",
+  "matrixcalculator": "2026-12-14",
+  "pvaluecalculator": "2026-12-14",
+  "salestaxcalculator": "2026-12-14",
+  "cdcalculator": "2026-12-14",
+  "bondcalculator": "2026-12-14",
+  "aprcalculator": "2026-12-14",
+  "commissioncalculator": "2026-12-14",
   "electricitycalculator": "2026-12-14",
   "horsepowercalculator": "2026-12-14",
   "gdpcalculator": "2026-12-14",
