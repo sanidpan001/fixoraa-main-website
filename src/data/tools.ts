@@ -2133,6 +2133,16 @@ export const niches: Niche[] = [
       { name: "MassMath", slug: "masscalculator", url: "https://calculators.fixoraa.tech/masscalculator/", blurb: "Mass calculator \u2014 density, volume and planet weight" },
       { name: "WeightMath", slug: "weightcalculator", url: "https://calculators.fixoraa.tech/weightcalculator/", blurb: "Weight calculator \u2014 conversions and healthy range" },
       { name: "TireMath", slug: "tiresizecalculator", url: "https://calculators.fixoraa.tech/tiresizecalculator/", blurb: "Tire size calculator \u2014 diameter and speedometer error" },
+      { name: "RoofMath", slug: "roofingcalculator", url: "https://calculators.fixoraa.tech/roofingcalculator/", blurb: "Roofing calculator \u2014 area, squares, bundles and cost" },
+      { name: "BandMath", slug: "bandwidthcalculator", url: "https://calculators.fixoraa.tech/bandwidthcalculator/", blurb: "Bandwidth calculator \u2014 download time and data usage" },
+      { name: "UrlCode", slug: "urlencodecalculator", url: "https://calculators.fixoraa.tech/urlencodecalculator/", blurb: "URL encode decode calculator" },
+      { name: "DurationMath", slug: "timedurationcalculator", url: "https://calculators.fixoraa.tech/timedurationcalculator/", blurb: "Time duration calculator \u2014 between date-times" },
+      { name: "WeekDay", slug: "dayoftheweekcalculator", url: "https://calculators.fixoraa.tech/dayoftheweekcalculator/", blurb: "Day of the week calculator for any date" },
+      { name: "UkMortgage", slug: "mortgagecalculatoruk", url: "https://calculators.fixoraa.tech/mortgagecalculatoruk/", blurb: "Mortgage calculator UK \u2014 repayment vs interest-only" },
+      { name: "CaMortgage", slug: "canadianmortgagecalculator", url: "https://calculators.fixoraa.tech/canadianmortgagecalculator/", blurb: "Canadian mortgage calculator \u2014 semi-annual compounding" },
+      { name: "InterestMath", slug: "interestcalculator", url: "https://calculators.fixoraa.tech/interestcalculator/", blurb: "Interest calculator \u2014 simple vs compound and APY" },
+      { name: "ExamAge", slug: "examagecalculator", url: "https://calculators.fixoraa.tech/examagecalculator/", blurb: "Exam age calculator \u2014 eligibility by cut-off date" },
+      { name: "IndiaBmi", slug: "indianbmicalculator", url: "https://calculators.fixoraa.tech/indianbmicalculator/", blurb: "Indian BMI calculator with Asian cut-offs" },
     ],
   },
 ];
@@ -2176,6 +2186,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "roofingcalculator": "2026-12-14",
+  "bandwidthcalculator": "2026-12-14",
+  "urlencodecalculator": "2026-12-14",
+  "timedurationcalculator": "2026-12-14",
+  "dayoftheweekcalculator": "2026-12-14",
+  "mortgagecalculatoruk": "2026-12-14",
+  "canadianmortgagecalculator": "2026-12-14",
+  "interestcalculator": "2026-12-14",
+  "examagecalculator": "2026-12-14",
+  "indianbmicalculator": "2026-12-14",
   "bignumbercalculator": "2026-12-14",
   "basiccalculator": "2026-12-14",
   "commonfactorcalculator": "2026-12-14",
