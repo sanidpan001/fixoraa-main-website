@@ -277,6 +277,7 @@ export const niches: Niche[] = [
       { name: "DeedMate", slug: "partnershipdeed", url: "https://finance.fixoraa.tech/partnershipdeed/", blurb: "Partnership deed generator — draft a partnership firm deed with profit ratios, capital and clause library." },
       { name: "SettleDesk", slug: "fnfstatement", url: "https://finance.fixoraa.tech/fnfstatement/", blurb: "Full and final settlement generator — FnF statement with pro-rata salary, leave encashment and notice pay." },
       { name: "MonthlyMint", slug: "pomisc", url: "https://finance.fixoraa.tech/pomisc/", blurb: "POMIS calculator — Post Office Monthly Income Scheme monthly payout, total interest and closure estimator." },
+      { name: "OverCalc", slug: "overtimecalculator", url: "https://finance.fixoraa.tech/overtimecalculator/", blurb: "Overtime calculator — time and a half and double time pay" },
     ],
   },
   // ── Image Tools ──────────────────────────────────────────────────────
@@ -368,6 +369,7 @@ export const niches: Niche[] = [
       { name: "TiffTone", slug: "tifftopng", url: "https://image.fixoraa.tech/tifftopng/", blurb: "Convert TIFF to lossless PNG, keeping transparency" },
       { name: "TiffForge", slug: "jpgtotiff", url: "https://image.fixoraa.tech/jpgtotiff/", blurb: "Convert JPG images to TIFF, including multi-page TIFF files" },
       { name: "TiffWorks", slug: "pngtotiff", url: "https://image.fixoraa.tech/pngtotiff/", blurb: "Convert PNG to TIFF for print and archiving" },
+      { name: "BarMint", slug: "barcodegenerator", url: "https://image.fixoraa.tech/barcodegenerator/", blurb: "Generate EAN-13, UPC and Code 128 barcodes free, bulk included" },
     ],
   },
   // ── PDF Tools ────────────────────────────────────────────────────────
@@ -440,6 +442,7 @@ export const niches: Niche[] = [
       { name: "DocBind", slug: "docbind", url: "https://pdf.fixoraa.tech/docbind/", blurb: "Merge, split and organize PDF files online" },
       { name: "DocuMeta", slug: "documeta", url: "https://pdf.fixoraa.tech/documeta/", blurb: "View and edit PDF info and metadata" },
       { name: "FieldFill", slug: "fieldfill", url: "https://pdf.fixoraa.tech/fieldfill/", blurb: "Fill fillable PDF forms & save them filled" },
+      { name: "ListenPDF", slug: "pdftospeech", url: "https://pdf.fixoraa.tech/pdftospeech/", blurb: "Listen to any PDF read aloud — free text to speech, no upload" },
     ],
   },
   // ── Text Tools ───────────────────────────────────────────────────────
@@ -540,6 +543,7 @@ export const niches: Niche[] = [
       { name: "SonnetCheck", slug: "sonnetcheck", url: "https://text.fixoraa.tech/sonnetcheck/", blurb: "Check whether a poem is a Shakespearean or Petrarchan sonnet, with line count, rhyme scheme, and form validation." },
       { name: "UserNameGen", slug: "usernamegen", url: "https://text.fixoraa.tech/usernamegen/", blurb: "Generate cool username ideas instantly: unique, gaming and social usernames from any word, with availability-friendly styles and no signup." },
       { name: "ProsePolish", slug: "grammarcheck", url: "https://text.fixoraa.tech/grammarcheck/", blurb: "Grammar checker — free AI grammar and spell check with corrected text, fix explanations and instant local checks." },
+      { name: "TinyType", slug: "smalltextgenerator", url: "https://text.fixoraa.tech/smalltextgenerator/", blurb: "Small text generator — tiny fonts to copy and paste anywhere" },
     ],
   },
   // ── Developer Tools ──────────────────────────────────────────────────
@@ -695,6 +699,8 @@ export const niches: Niche[] = [
       { name: "ZodForge", slug: "jsontozod", url: "https://dev.fixoraa.tech/jsontozod/", blurb: "JSON to Zod — generate Zod validation schemas from any JSON instantly, with inferred TypeScript types." },
       { name: "PolicyPilot", slug: "privacypolicy", url: "https://dev.fixoraa.tech/privacypolicy/", blurb: "Privacy policy generator — create a free privacy policy for your website or app with GDPR/CCPA sections." },
       { name: "Redirectly", slug: "redirectgen", url: "https://dev.fixoraa.tech/redirectgen/", blurb: "Redirect generator — create .htaccess and nginx 301 redirect rules from old-to-new URL lists, with loop checks." },
+      { name: "CornerCraft", slug: "borderradiusgenerator", url: "https://dev.fixoraa.tech/borderradiusgenerator/", blurb: "CSS border radius generator with blob mode and copy-ready code" },
+      { name: "QueryPretty", slug: "sqlformatter", url: "https://dev.fixoraa.tech/sqlformatter/", blurb: "SQL formatter and beautifier online — free, private, instant" },
     ],
   },
   // ── Date & Time ──────────────────────────────────────────────────────
@@ -925,6 +931,7 @@ export const niches: Niche[] = [
       { name: "HueCheck", slug: "ishiharatest", url: "https://health.fixoraa.tech/ishiharatest/", blurb: "Colour blind test — Ishihara-style plates generated in your browser to screen red-green colour vision, with a kids mode." },
       { name: "SharpSight", slug: "snellenchart", url: "https://health.fixoraa.tech/snellenchart/", blurb: "Eye test online — a calibrated Snellen eye chart and visual acuity check you can take at home." },
       { name: "CalciTrack", slug: "calciumintake", url: "https://health.fixoraa.tech/calciumintake/", blurb: "Calcium intake calculator — tick the foods you ate today and see your calcium total against your daily target." },
+      { name: "SoberCalc", slug: "baccalculator", url: "https://health.fixoraa.tech/baccalculator/", blurb: "Blood alcohol (BAC) calculator with sober-time estimate" },
     ],
   },
   // ── Fun & Lifestyle ──────────────────────────────────────────────────
@@ -1670,6 +1677,7 @@ export const niches: Niche[] = [
       { name: "GiggleScript", slug: "madlibs", url: "https://fun.fixoraa.tech/madlibs/", blurb: "Mad Libs game — fill in the blanks and reveal a silly story; 6 templates, auto-fill word banks, play free." },
       { name: "BottleSpin", slug: "spinbottle", url: "https://fun.fixoraa.tech/spinbottle/", blurb: "Spin the bottle game — add players, spin the bottle online, with optional clean truth or dare cards." },
       { name: "TruthTrap", slug: "twotruths", url: "https://fun.fixoraa.tech/twotruths/", blurb: "Two truths and a lie — game maker with shuffled cards, pass-and-play cover and an idea bank, play free." },
+      { name: "TeamSplit", slug: "teamgenerator", url: "https://fun.fixoraa.tech/teamgenerator/", blurb: "Random team generator — split names into balanced teams free" },
     ],
   },
   // ── Converters ───────────────────────────────────────────────────────
@@ -1734,6 +1742,7 @@ export const niches: Niche[] = [
       { name: "RunSplit", slug: "runsplit", url: "https://convert.fixoraa.tech/runsplit/", blurb: "Find running pace: enter total time and distance to get pace per kilometre and pace in seconds." },
       { name: "SpeedCalc", slug: "speedcalc", url: "https://convert.fixoraa.tech/speedcalc/", blurb: "Find speed: enter distance and time to get speed in distance units per hour." },
       { name: "WalkPace", slug: "walkpace", url: "https://convert.fixoraa.tech/walkpace/", blurb: "Calculate walking pace: enter distance and time to get pace per kilometre in seconds and average speed in km per hour." },
+      { name: "RingFit", slug: "ringsizeconverter", url: "https://convert.fixoraa.tech/ringsizeconverter/", blurb: "Ring size converter — US, UK, EU and Japan sizes with mm chart" },
     ],
   },
   // ── Study & Career ───────────────────────────────────────────────────
@@ -1914,6 +1923,7 @@ export const niches: Niche[] = [
       { name: "GapDeclare", slug: "gapcert", url: "https://study.fixoraa.tech/gapcert/", blurb: "Gap certificate generator — gap year declaration and affidavit format for college admission, with reason library." },
       { name: "NocNest", slug: "nocletter", url: "https://study.fixoraa.tech/nocletter/", blurb: "NOC generator — no objection certificate formats for visa, travel, internship and business use, printable." },
       { name: "PermitPen", slug: "permissionletter", url: "https://study.fixoraa.tech/permissionletter/", blurb: "Permission letter generator — formal permission request letters for work from home, study, events and more." },
+      { name: "AtomAtlas", slug: "periodictable", url: "https://study.fixoraa.tech/periodictable/", blurb: "Interactive periodic table — all 118 elements with details" },
     ],
   },
   // ── Video Tools ──────────────────────────────────────────────────────
@@ -2076,6 +2086,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "pdftospeech": "2026-12-14",
+  "barcodegenerator": "2026-12-14",
+  "smalltextgenerator": "2026-12-14",
+  "overtimecalculator": "2026-12-14",
+  "ringsizeconverter": "2026-12-14",
+  "borderradiusgenerator": "2026-12-14",
+  "sqlformatter": "2026-12-14",
+  "teamgenerator": "2026-12-14",
+  "baccalculator": "2026-12-14",
+  "periodictable": "2026-12-14",
   "videotogif": "2026-12-01",
   "videoframe": "2026-12-01",
   "videocompress": "2026-12-01",
