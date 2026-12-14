@@ -2113,6 +2113,16 @@ export const niches: Niche[] = [
       { name: "IraNest", slug: "iracalculator", url: "https://calculators.fixoraa.tech/iracalculator/", blurb: "IRA calculator \u2014 growth and deduction estimate" },
       { name: "CollegeCost", slug: "collegecostcalculator", url: "https://calculators.fixoraa.tech/collegecostcalculator/", blurb: "College cost calculator \u2014 projection and monthly saving" },
       { name: "RepayMath", slug: "repaymentcalculator", url: "https://calculators.fixoraa.tech/repaymentcalculator/", blurb: "Repayment calculator \u2014 solve payment, term or rate" },
+      { name: "RentMath", slug: "rentcalculator", url: "https://calculators.fixoraa.tech/rentcalculator/", blurb: "Rent calculator \u2014 affordability and income needed" },
+      { name: "CarbCount", slug: "carbohydratecalculator", url: "https://calculators.fixoraa.tech/carbohydratecalculator/", blurb: "Carbohydrate calculator \u2014 daily carbs by goal" },
+      { name: "LeanMass", slug: "leanbodymasscalculator", url: "https://calculators.fixoraa.tech/leanbodymasscalculator/", blurb: "Lean body mass calculator \u2014 Boer, James and Hume" },
+      { name: "HeartZone", slug: "targetheartratecalculator", url: "https://calculators.fixoraa.tech/targetheartratecalculator/", blurb: "Target heart rate calculator with training zones" },
+      { name: "FatIntake", slug: "fatintakecalculator", url: "https://calculators.fixoraa.tech/fatintakecalculator/", blurb: "Fat intake calculator \u2014 daily fat grams" },
+      { name: "GfrCalc", slug: "gfrcalculator", url: "https://calculators.fixoraa.tech/gfrcalculator/", blurb: "GFR calculator \u2014 eGFR CKD-EPI 2021 estimate" },
+      { name: "BodyType", slug: "bodytypecalculator", url: "https://calculators.fixoraa.tech/bodytypecalculator/", blurb: "Body type calculator \u2014 somatotype estimate" },
+      { name: "PointsCalc", slug: "weightwatcherspointscalculator", url: "https://calculators.fixoraa.tech/weightwatcherspointscalculator/", blurb: "Weight watchers points calculator \u2014 unofficial estimate" },
+      { name: "Conceive", slug: "pregnancyconceptioncalculator", url: "https://calculators.fixoraa.tech/pregnancyconceptioncalculator/", blurb: "Pregnancy conception calculator \u2014 fertile window" },
+      { name: "SeqMath", slug: "numbersequencecalculator", url: "https://calculators.fixoraa.tech/numbersequencecalculator/", blurb: "Number sequence calculator \u2014 nth term and sum" },
     ],
   },
 ];
@@ -2156,6 +2166,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "rentcalculator": "2026-12-14",
+  "carbohydratecalculator": "2026-12-14",
+  "leanbodymasscalculator": "2026-12-14",
+  "targetheartratecalculator": "2026-12-14",
+  "fatintakecalculator": "2026-12-14",
+  "gfrcalculator": "2026-12-14",
+  "bodytypecalculator": "2026-12-14",
+  "weightwatcherspointscalculator": "2026-12-14",
+  "pregnancyconceptioncalculator": "2026-12-14",
+  "numbersequencecalculator": "2026-12-14",
   "autoleasecalculator": "2026-12-14",
   "mortgagepayoffcalculator": "2026-12-14",
   "mortgageamortizationcalculator": "2026-12-14",
