@@ -2043,6 +2043,16 @@ export const niches: Niche[] = [
       { name: "GenSize", slug: "gensize", url: "https://fun.fixoraa.tech/gensize/", blurb: "GenSize \u2014 free online generator size calculator. Tick appliances from a wattage library to get total running watts, peak starting watts with the largest motor handled" },
       { name: "DryRoom", slug: "dryroom", url: "https://fun.fixoraa.tech/dryroom/", blurb: "Dehumidifier size calculator: get the right pints-per-day capacity from room size, dampness and ceiling" },
       { name: "HayWise", slug: "haywise", url: "https://fun.fixoraa.tech/haywise/", blurb: "Free horse hay calculator: daily hay by body weight, winter season totals, bale counts and cost." },
+      { name: "ReturnMint", slug: "roicalculator", url: "https://calculators.fixoraa.tech/roicalculator/", blurb: "ROI calculator \u2014 total return and annualised CAGR" },
+      { name: "InterestNest", slug: "simpleinterestcalculator", url: "https://calculators.fixoraa.tech/simpleinterestcalculator/", blurb: "Simple interest calculator with maturity table" },
+      { name: "BaseBurn", slug: "bmrcalculator", url: "https://calculators.fixoraa.tech/bmrcalculator/", blurb: "BMR calculator \u2014 Mifflin-St Jeor, Harris-Benedict and TDEE" },
+      { name: "TipSplit", slug: "tipcalculator", url: "https://calculators.fixoraa.tech/tipcalculator/", blurb: "Tip calculator \u2014 split the bill fairly" },
+      { name: "GradeForge", slug: "gradecalculator", url: "https://calculators.fixoraa.tech/gradecalculator/", blurb: "Weighted grade calculator with what-if final" },
+      { name: "RepMax", slug: "onerepmaxcalculator", url: "https://calculators.fixoraa.tech/onerepmaxcalculator/", blurb: "One rep max calculator \u2014 Epley, Brzycki and percentage table" },
+      { name: "TriRight", slug: "pythagoreantheoremcalculator", url: "https://calculators.fixoraa.tech/pythagoreantheoremcalculator/", blurb: "Pythagorean theorem calculator \u2014 solve any side" },
+      { name: "SlopeSmith", slug: "slopecalculator", url: "https://calculators.fixoraa.tech/slopecalculator/", blurb: "Slope calculator \u2014 gradient, angle and grade percent" },
+      { name: "ChanceLab", slug: "probabilitycalculator", url: "https://calculators.fixoraa.tech/probabilitycalculator/", blurb: "Probability calculator \u2014 AND, OR, odds and combinations" },
+      { name: "SampleSure", slug: "samplesizecalculator", url: "https://calculators.fixoraa.tech/samplesizecalculator/", blurb: "Sample size calculator \u2014 confidence, margin and population" },
     ],
   },
 ];
@@ -2086,6 +2096,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "roicalculator": "2026-12-14",
+  "simpleinterestcalculator": "2026-12-14",
+  "bmrcalculator": "2026-12-14",
+  "tipcalculator": "2026-12-14",
+  "gradecalculator": "2026-12-14",
+  "onerepmaxcalculator": "2026-12-14",
+  "pythagoreantheoremcalculator": "2026-12-14",
+  "slopecalculator": "2026-12-14",
+  "probabilitycalculator": "2026-12-14",
+  "samplesizecalculator": "2026-12-14",
   "pdftospeech": "2026-12-14",
   "barcodegenerator": "2026-12-14",
   "smalltextgenerator": "2026-12-14",
