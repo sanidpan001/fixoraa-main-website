@@ -2123,6 +2123,16 @@ export const niches: Niche[] = [
       { name: "PointsCalc", slug: "weightwatcherspointscalculator", url: "https://calculators.fixoraa.tech/weightwatcherspointscalculator/", blurb: "Weight watchers points calculator \u2014 unofficial estimate" },
       { name: "Conceive", slug: "pregnancyconceptioncalculator", url: "https://calculators.fixoraa.tech/pregnancyconceptioncalculator/", blurb: "Pregnancy conception calculator \u2014 fertile window" },
       { name: "SeqMath", slug: "numbersequencecalculator", url: "https://calculators.fixoraa.tech/numbersequencecalculator/", blurb: "Number sequence calculator \u2014 nth term and sum" },
+      { name: "BigNum", slug: "bignumbercalculator", url: "https://calculators.fixoraa.tech/bignumbercalculator/", blurb: "Big number calculator \u2014 exact big integer arithmetic" },
+      { name: "BasicCalc", slug: "basiccalculator", url: "https://calculators.fixoraa.tech/basiccalculator/", blurb: "Basic calculator with history tape" },
+      { name: "CommonFactor", slug: "commonfactorcalculator", url: "https://calculators.fixoraa.tech/commonfactorcalculator/", blurb: "Common factor calculator \u2014 GCF and LCM" },
+      { name: "TimeMath", slug: "timecalculator", url: "https://calculators.fixoraa.tech/timecalculator/", blurb: "Time calculator \u2014 add, subtract and duration" },
+      { name: "HoursMath", slug: "hourscalculator", url: "https://calculators.fixoraa.tech/hourscalculator/", blurb: "Hours calculator \u2014 work hours and pay" },
+      { name: "LoveCalc", slug: "lovecalculator", url: "https://calculators.fixoraa.tech/lovecalculator/", blurb: "Love calculator \u2014 fun name compatibility" },
+      { name: "EngineHp", slug: "enginehorsepowercalculator", url: "https://calculators.fixoraa.tech/enginehorsepowercalculator/", blurb: "Engine horsepower calculator \u2014 ET and trap speed" },
+      { name: "MassMath", slug: "masscalculator", url: "https://calculators.fixoraa.tech/masscalculator/", blurb: "Mass calculator \u2014 density, volume and planet weight" },
+      { name: "WeightMath", slug: "weightcalculator", url: "https://calculators.fixoraa.tech/weightcalculator/", blurb: "Weight calculator \u2014 conversions and healthy range" },
+      { name: "TireMath", slug: "tiresizecalculator", url: "https://calculators.fixoraa.tech/tiresizecalculator/", blurb: "Tire size calculator \u2014 diameter and speedometer error" },
     ],
   },
 ];
@@ -2166,6 +2176,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "bignumbercalculator": "2026-12-14",
+  "basiccalculator": "2026-12-14",
+  "commonfactorcalculator": "2026-12-14",
+  "timecalculator": "2026-12-14",
+  "hourscalculator": "2026-12-14",
+  "lovecalculator": "2026-12-14",
+  "enginehorsepowercalculator": "2026-12-14",
+  "masscalculator": "2026-12-14",
+  "weightcalculator": "2026-12-14",
+  "tiresizecalculator": "2026-12-14",
   "rentcalculator": "2026-12-14",
   "carbohydratecalculator": "2026-12-14",
   "leanbodymasscalculator": "2026-12-14",
