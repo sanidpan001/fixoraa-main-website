@@ -2053,6 +2053,16 @@ export const niches: Niche[] = [
       { name: "SlopeSmith", slug: "slopecalculator", url: "https://calculators.fixoraa.tech/slopecalculator/", blurb: "Slope calculator \u2014 gradient, angle and grade percent" },
       { name: "ChanceLab", slug: "probabilitycalculator", url: "https://calculators.fixoraa.tech/probabilitycalculator/", blurb: "Probability calculator \u2014 AND, OR, odds and combinations" },
       { name: "SampleSure", slug: "samplesizecalculator", url: "https://calculators.fixoraa.tech/samplesizecalculator/", blurb: "Sample size calculator \u2014 confidence, margin and population" },
+      { name: "StepSip", slug: "stepupsipcalculator", url: "https://calculators.fixoraa.tech/stepupsipcalculator/", blurb: "Step-up SIP calculator \u2014 annual increase, corpus and year table" },
+      { name: "AtalNest", slug: "apycalculator", url: "https://calculators.fixoraa.tech/apycalculator/", blurb: "Atal Pension Yojana calculator \u2014 contribution by entry age and pension slab" },
+      { name: "StampEase", slug: "stampdutycalculator", url: "https://calculators.fixoraa.tech/stampdutycalculator/", blurb: "Stamp duty calculator for Indian states with registration charges" },
+      { name: "GainTax", slug: "capitalgainscalculator", url: "https://calculators.fixoraa.tech/capitalgainscalculator/", blurb: "Capital gains tax calculator \u2014 STCG and LTCG estimate" },
+      { name: "AdvanceTax", slug: "advancetaxcalculator", url: "https://calculators.fixoraa.tech/advancetaxcalculator/", blurb: "Advance tax instalments and interest estimator" },
+      { name: "Confident", slug: "confidenceintervalcalculator", url: "https://calculators.fixoraa.tech/confidenceintervalcalculator/", blurb: "Confidence interval calculator for mean and proportion" },
+      { name: "PermComb", slug: "permutationcombinationcalculator", url: "https://calculators.fixoraa.tech/permutationcombinationcalculator/", blurb: "Permutation and combination calculator \u2014 nPr and nCr" },
+      { name: "PowerCalc", slug: "exponentcalculator", url: "https://calculators.fixoraa.tech/exponentcalculator/", blurb: "Exponent calculator \u2014 powers, roots and exponent laws" },
+      { name: "AreaFoot", slug: "squarefootagecalculator", url: "https://calculators.fixoraa.tech/squarefootagecalculator/", blurb: "Square footage calculator \u2014 rooms, L-shapes and cost" },
+      { name: "ClockCard", slug: "timecardcalculator", url: "https://calculators.fixoraa.tech/timecardcalculator/", blurb: "Time card calculator \u2014 hours, overtime and weekly pay" },
     ],
   },
 ];
@@ -2096,6 +2106,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "stepupsipcalculator": "2026-12-14",
+  "apycalculator": "2026-12-14",
+  "stampdutycalculator": "2026-12-14",
+  "capitalgainscalculator": "2026-12-14",
+  "advancetaxcalculator": "2026-12-14",
+  "confidenceintervalcalculator": "2026-12-14",
+  "permutationcombinationcalculator": "2026-12-14",
+  "exponentcalculator": "2026-12-14",
+  "squarefootagecalculator": "2026-12-14",
+  "timecardcalculator": "2026-12-14",
   "roicalculator": "2026-12-14",
   "simpleinterestcalculator": "2026-12-14",
   "bmrcalculator": "2026-12-14",
