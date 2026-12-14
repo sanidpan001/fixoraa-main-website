@@ -175,14 +175,20 @@ if (shardSkipped > 0) {
   );
 }
 
-/** The 10 site categories, each with its MERGED tools array. */
+/** The site categories, each with its MERGED tools array.
+ *  Calculators (12th niche, 2026-12-14) is a collection niche: its seed
+ *  tools already live in other niches, so slug dedupe keeps totalTools
+ *  unchanged and its list is read from the raw niche entry instead. */
 export const niches = legacyNiches.map((n) => ({
   name: displayName(n),
   slug: n.slug,
   tagline: n.tagline,
-  tools: mergedAll
-    .filter((t) => t.nicheSlug === n.slug)
-    .map((t) => ({ name: t.name, slug: t.slug, url: t.url, blurb: t.blurb })),
+  tools:
+    n.slug === 'calculators'
+      ? n.tools.map((t) => ({ name: t.name, slug: t.slug, url: t.url, blurb: t.blurb }))
+      : mergedAll
+          .filter((t) => t.nicheSlug === n.slug)
+          .map((t) => ({ name: t.name, slug: t.slug, url: t.url, blurb: t.blurb })),
 }));
 
 export const allTools: LibTool[] = mergedAll;
@@ -256,9 +262,25 @@ export function getCollections(): Collection[] {
     },
   ];
   for (const n of legacyNiches) {
-    const tools = mergedAll
-      .filter((t) => t.nicheSlug === n.slug)
-      .sort((a, b) => a.name.localeCompare(b.name));
+    const tools =
+      n.slug === 'calculators'
+        ? n.tools
+            .map((t) => ({
+              niche: displayName(n),
+              nicheSlug: n.slug,
+              name: t.name,
+              slug: t.slug,
+              url: t.url,
+              blurb: t.blurb,
+              added: null,
+              category: displayName(n),
+              subcategory: `${displayName(n)} — More Tools`,
+              subSlug: subcatSlug(`${n.name} — More Tools`),
+            }))
+            .sort((a, b) => a.name.localeCompare(b.name))
+        : mergedAll
+            .filter((t) => t.nicheSlug === n.slug)
+            .sort((a, b) => a.name.localeCompare(b.name));
     cols.push({
       id: n.slug,
       kind: 'niche',
@@ -439,7 +461,10 @@ export function getManifest(): Manifest {
       slug: n.slug,
       name: displayName(n),
       tagline: n.tagline,
-      count: mergedAll.filter((t) => t.nicheSlug === n.slug).length,
+      count:
+        n.slug === 'calculators'
+          ? n.tools.length
+          : mergedAll.filter((t) => t.nicheSlug === n.slug).length,
       shards: ids,
       subcategories: subs
         .filter((s) => s.categorySlug === n.slug)

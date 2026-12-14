@@ -1,0 +1,331 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { niches } from '../../lib/tools-data';
+import ToolSearchBox from '../../components/ToolSearchBox.astro';
+
+const niche = niches.find((n) => n.slug === 'calculators');
+const title = "Calculators — Free Online Calculators for Money, Health & Study | Fixoraa";
+const description = "Free online calculators in one place: EMI, SIP, BMI, salary, age, percentage and more. No signup, no watermark, unlimited free usage — every calculator runs in your browser.";
+const faqs = [
+  { q: "Are these calculators really free?", a: "Yes — every calculator here works fully without payment, signup or watermark, as many times as you need. Open the tool, enter your numbers, read the result." },
+  { q: "Do my numbers get uploaded anywhere?", a: "No. The calculators run in your browser, so the figures you type stay on your device. There is no account and no sign-in, so nothing is tied to your identity." },
+  { q: "Why do some calculators open on finance or health pages?", a: "Calculators is Fixoraa's collection shelf: the strongest calculators from the finance, health, study and date niches are gathered here in one place, and each card opens the tool at its home address. New calculators will be added here first." },
+  { q: "Can I trust the results for big decisions?", a: "The calculators show their working and use standard formulas, which makes them great for planning and comparing options. For a loan, tax filing or medical decision, treat the result as a well-informed estimate and confirm the final figures with your bank, advisor or doctor." },
+];
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+---
+<Layout title={title} description={description}>
+<script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />
+<main class="mx-auto max-w-3xl px-4 py-10 sm:py-14">
+  <div class="text-center mb-10">
+    <span class="inline-block text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full text-white bg-gradient-to-r from-[#FF5A5F] via-[#F43F8E] to-[#9333EA] mb-4">Category Guide</span>
+    <h1 class="text-4xl sm:text-5xl font-black tracking-tight text-neutral-900">Calc<span class="bg-gradient-to-r from-[#FF5A5F] via-[#F43F8E] to-[#9333EA] bg-clip-text text-transparent">ulators</span></h1>
+    <p class="mt-4 text-lg text-neutral-600">{niche.tagline}</p>
+    <p class="mt-2 text-neutral-500 text-sm">{niche.tools.length} free calculators · No signup · No watermark · Also at <a class="font-bold text-[#9333EA] hover:underline" href="https://calculators.fixoraa.tech/">calculators.fixoraa.tech</a></p>
+  </div>
+
+  <div class="mb-10"><ToolSearchBox /></div>
+
+  <article class="space-y-6 text-neutral-700 leading-relaxed">
+    <p class="text-lg text-neutral-800">
+      Some questions just need one honest number, fast — a loan EMI before you sign the papers, a BMI before you plan the diet, a percentage before the form is submitted, an age in exact days for an official letter. This category collects Fixoraa's calculators from every shelf into one place: money, health, study, dates and everyday maths. Each calculator shows its working, so you can change an assumption — a rate, a tenure, a monthly amount — and watch the answer move. No signup, no watermark, unlimited free usage, and everything runs in your browser.
+    </p>
+    <p>
+      Start with the money calculators if you are planning something big: EMI and loan payoff timelines, SIP and RD growth, salary breakup and hike maths, emergency-fund planning. The health shelf covers BMI, calories, protein and pace; the study shelf handles percentages, grades and exam planning; and the date calculators settle ages, countdowns and working days exactly. New calculators will land in this category first.
+    </p>
+  </article>
+
+  <h2 class="text-2xl font-black text-neutral-900 mt-12 mb-6">All calculators</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+      <a href="https://finance.fixoraa.tech/taxly/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">Taxly</h3>
+        <p class="text-sm text-neutral-600 mt-1">Income tax calculator — old vs new regime</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/pomisc/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">MonthlyMint</h3>
+        <p class="text-sm text-neutral-600 mt-1">POMIS calculator — Post Office Monthly Income Scheme monthly payout, total interest and closure estimator.</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/taxsnap/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">TaxSnap</h3>
+        <p class="text-sm text-neutral-600 mt-1">Quick GST calculator for bills and invoices</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/billdue/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">BillDue</h3>
+        <p class="text-sm text-neutral-600 mt-1">Calculate your total monthly bills and find your next due date in days with the free BillDue monthly bills calculator.</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/kvpcalc/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">DoublePatra</h3>
+        <p class="text-sm text-neutral-600 mt-1">KVP calculator — Kisan Vikas Patra doubling time, maturity value and year-by-year growth at the current rate.</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/hikemath/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">HikeMath</h3>
+        <p class="text-sm text-neutral-600 mt-1">Salary hike calculator — new CTC & in-hand</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/sipscope/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">SIPScope</h3>
+        <p class="text-sm text-neutral-600 mt-1">SIP calculator — project mutual fund growth</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/slabwise/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">SlabWise</h3>
+        <p class="text-sm text-neutral-600 mt-1">GST calculator with India's latest tax slabs</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/burnrate/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">BurnRate</h3>
+        <p class="text-sm text-neutral-600 mt-1">Startup runway and burn rate calculator</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/growsafe/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">GrowSafe</h3>
+        <p class="text-sm text-neutral-600 mt-1">PPF calculator with year-by-year balance table</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/solorate/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">SoloRate</h3>
+        <p class="text-sm text-neutral-600 mt-1">Freelance rate calculator — target income to hourly rate</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/ledgerly/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">Ledgerly</h3>
+        <p class="text-sm text-neutral-600 mt-1">Net worth calculator — assets vs liabilities tracker</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/billvolt/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">BillVolt</h3>
+        <p class="text-sm text-neutral-600 mt-1">BillVolt — free online electricity bill calculator. Editable slab-rate bill estimator PLUS per-appliance monthly cost — yesterday's ACCool sizes one AC; this prices the</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/cagrcalc/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">CagrCalc</h3>
+        <p class="text-sm text-neutral-600 mt-1">Free CAGR calculator: compute compound annual growth rate, compare two investments side by side, reverse</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/scsscalc/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">SilverNest</h3>
+        <p class="text-sm text-neutral-600 mt-1">SCSS calculator — Senior Citizens Savings Scheme quarterly interest payouts, full payout schedule and extension comparison.</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/evenpoint/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">EvenPoint</h3>
+        <p class="text-sm text-neutral-600 mt-1">Break-even point calculator for any business</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/compomint/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">CompoMint</h3>
+        <p class="text-sm text-neutral-600 mt-1">Compound interest calculator with growth projections</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/autofenix/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">AutoFenix</h3>
+        <p class="text-sm text-neutral-600 mt-1">Car and bike loan EMI calculator with down payment</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/snowyield/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">SnowYield</h3>
+        <p class="text-sm text-neutral-600 mt-1">Dividend DRIP growth calculator</p>
+      </a>
+      <a href="https://finance.fixoraa.tech/shiftzero/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">ShiftZero</h3>
+        <p class="text-sm text-neutral-600 mt-1">Balance transfer savings calculator</p>
+      </a>
+      <a href="https://health.fixoraa.tech/bikefit/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">BikeFit</h3>
+        <p class="text-sm text-neutral-600 mt-1">Bike fit calculator: saddle height by LeMond and Hamley methods, frame size, handlebar width and fit</p>
+      </a>
+      <a href="https://health.fixoraa.tech/rowpace/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">RowPace</h3>
+        <p class="text-sm text-neutral-600 mt-1">Rowing pace calculator: convert split, watts, time and distance with the Concept2 formula.</p>
+      </a>
+      <a href="https://health.fixoraa.tech/bsacalc/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">SurfaceSelf</h3>
+        <p class="text-sm text-neutral-600 mt-1">BSA calculator — body surface area from height and weight with Du Bois, Mosteller, Haycock and Gehan-George formulas.</p>
+      </a>
+      <a href="https://health.fixoraa.tech/zonebeat/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">ZoneBeat</h3>
+        <p class="text-sm text-neutral-600 mt-1">Heart-rate training zones calculator</p>
+      </a>
+      <a href="https://health.fixoraa.tech/duebloom/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">DueBloom</h3>
+        <p class="text-sm text-neutral-600 mt-1">Pregnancy due date calculator with trimester timeline</p>
+      </a>
+      <a href="https://health.fixoraa.tech/leanlens/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">LeanLens</h3>
+        <p class="text-sm text-neutral-600 mt-1">Body fat calculator using the US Navy tape method</p>
+      </a>
+      <a href="https://health.fixoraa.tech/petplate/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">PetPlate</h3>
+        <p class="text-sm text-neutral-600 mt-1">PetPlate — free online pet food calculator daily calories. Vet-formula calories by weight/age/activity, converted to grams using YOUR food's energy density, plus a daily</p>
+      </a>
+      <a href="https://health.fixoraa.tech/stepgoal/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">StepGoal</h3>
+        <p class="text-sm text-neutral-600 mt-1">Turn your daily steps into distance, calories and a realistic step goal. Free walking calculator with presets, history and goal tracking.</p>
+      </a>
+      <a href="https://health.fixoraa.tech/cardiomap/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">CardioMap</h3>
+        <p class="text-sm text-neutral-600 mt-1">Heart rate zones calculator with Karvonen mode</p>
+      </a>
+      <a href="https://health.fixoraa.tech/platecalc/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">PlateCalc</h3>
+        <p class="text-sm text-neutral-600 mt-1">Free barbell plate calculator: enter your target weight for exact plates per side, warm-up sets and a</p>
+      </a>
+      <a href="https://health.fixoraa.tech/chococheck/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">ChocoCheck</h3>
+        <p class="text-sm text-neutral-600 mt-1">Free dog chocolate toxicity calculator: instant theobromine dose (mg/kg), risk level, per-type</p>
+      </a>
+      <a href="https://health.fixoraa.tech/cyclesleep/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">CycleSleep</h3>
+        <p class="text-sm text-neutral-600 mt-1">Sleep cycle calculator: find the best bedtime or wake-up time from 90-minute sleep cycles, with</p>
+      </a>
+      <a href="https://health.fixoraa.tech/warmupwise/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">WarmUpWise</h3>
+        <p class="text-sm text-neutral-600 mt-1">Warm-up set calculator: build your barbell ramp with exact set weights, reps, rest times and per-side</p>
+      </a>
+      <a href="https://health.fixoraa.tech/runcadence/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">RunCadence</h3>
+        <p class="text-sm text-neutral-600 mt-1">Calculate your running cadence in steps per minute, stride length and steps per kilometre with RunCadence, the free running cadence calculator.</p>
+      </a>
+      <a href="https://study.fixoraa.tech/phlab/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">pHLab</h3>
+        <p class="text-sm text-neutral-600 mt-1">Free pH calculator: convert hydrogen or hydroxide concentration to pH and pOH instantly, with acidity verdict, presets, and history.</p>
+      </a>
+      <a href="https://study.fixoraa.tech/ohmslaw/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">OhmsLaw</h3>
+        <p class="text-sm text-neutral-600 mt-1">Ohm's law calculator: solve voltage, current, resistance and power with worked steps.</p>
+      </a>
+      <a href="https://study.fixoraa.tech/bookpace" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">BookPace</h3>
+        <p class="text-sm text-neutral-600 mt-1">Reading time and pace calculator</p>
+      </a>
+      <a href="https://study.fixoraa.tech/statslab" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">StatsLab</h3>
+        <p class="text-sm text-neutral-600 mt-1">StatsLab — free online statistics calculator. Paste a data set for mean, median, mode, range, variance, both standard deviations, quartiles, IQR, outlier callouts and a</p>
+      </a>
+      <a href="https://study.fixoraa.tech/orbitlab/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">OrbitLab</h3>
+        <p class="text-sm text-neutral-600 mt-1">Free orbital period calculator: Kepler's third law for the ISS, geostationary orbit, the Moon, and planets, with orbital speed.</p>
+      </a>
+      <a href="https://study.fixoraa.tech/snelllab/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">SnellLab</h3>
+        <p class="text-sm text-neutral-600 mt-1">Free Snell's law calculator: refraction angle, bending, and total internal reflection with air, water, and glass presets.</p>
+      </a>
+      <a href="https://study.fixoraa.tech/rowreduce" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">RowReduce</h3>
+        <p class="text-sm text-neutral-600 mt-1">Matrix row-reduction calculator</p>
+      </a>
+      <a href="https://study.fixoraa.tech/calcprime" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">CalcPrime</h3>
+        <p class="text-sm text-neutral-600 mt-1">Scientific calculator with history tape</p>
+      </a>
+      <a href="https://time.fixoraa.tech/bizdays/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">BizDays</h3>
+        <p class="text-sm text-neutral-600 mt-1">Business days calculator — count and add working days</p>
+      </a>
+      <a href="https://time.fixoraa.tech/agearc/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">AgeArc</h3>
+        <p class="text-sm text-neutral-600 mt-1">Calculate exact age in years, months and days</p>
+      </a>
+      <a href="https://time.fixoraa.tech/workanniv/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">WorkAnniv</h3>
+        <p class="text-sm text-neutral-600 mt-1">Calculate years of service from any start date, countdown to 5/10/15/20-year milestones, and track team</p>
+      </a>
+      <a href="https://time.fixoraa.tech/daylength/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">DayLength</h3>
+        <p class="text-sm text-neutral-600 mt-1">Calculate daylight hours for any latitude and day of year with a simple solar model, plus night length.</p>
+      </a>
+      <a href="https://time.fixoraa.tech/vinyltime/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">VinylTime</h3>
+        <p class="text-sm text-neutral-600 mt-1">Calculate how long a vinyl side plays: vinyl record time by RPM, track count and average length, plus whether your album fits a side.</p>
+      </a>
+      <a href="https://convert.fixoraa.tech/fracify/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">Fracify</h3>
+        <p class="text-sm text-neutral-600 mt-1">Fraction calculator — add, subtract and simplify</p>
+      </a>
+      <a href="https://convert.fixoraa.tech/aspectly/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">Aspectly</h3>
+        <p class="text-sm text-neutral-600 mt-1">Aspect ratio calculator with common presets</p>
+      </a>
+      <a href="https://convert.fixoraa.tech/viewsize/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">ViewSize</h3>
+        <p class="text-sm text-neutral-600 mt-1">ViewSize — free online tv size calculator viewing distance. Diagonal + aspect → true width/height/area and a viewing-distance range with angle verdicts — not a single</p>
+      </a>
+      <a href="https://convert.fixoraa.tech/percentiq/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">PercentIQ</h3>
+        <p class="text-sm text-neutral-600 mt-1">Percentage calculator for discounts, marks and tips</p>
+      </a>
+      <a href="https://fun.fixoraa.tech/soilph/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">SoilPH</h3>
+        <p class="text-sm text-neutral-600 mt-1">Soil pH calculator: find exactly how much lime or sulfur your garden needs to hit its target pH, with</p>
+      </a>
+      <a href="https://fun.fixoraa.tech/gensize/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">GenSize</h3>
+        <p class="text-sm text-neutral-600 mt-1">GenSize — free online generator size calculator. Tick appliances from a wattage library to get total running watts, peak starting watts with the largest motor handled</p>
+      </a>
+      <a href="https://fun.fixoraa.tech/dryroom/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">DryRoom</h3>
+        <p class="text-sm text-neutral-600 mt-1">Dehumidifier size calculator: get the right pints-per-day capacity from room size, dampness and ceiling</p>
+      </a>
+      <a href="https://fun.fixoraa.tech/haywise/" target="_blank" rel="noopener" class="group relative block rounded-2xl bg-white border border-neutral-200 p-5 hover:shadow-lg hover:-translate-y-1 hover:border-neutral-300 transition-all">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full bg-[#9333EA]/10 text-[#9333EA] mb-3">Calculators</span>
+        <h3 class="text-lg font-bold text-neutral-900 pr-6">HayWise</h3>
+        <p class="text-sm text-neutral-600 mt-1">Free horse hay calculator: daily hay by body weight, winter season totals, bale counts and cost.</p>
+      </a>
+  </div>
+
+  <h2 class="text-2xl font-black text-neutral-900 mt-14 mb-6">Questions, answered</h2>
+  <div class="space-y-6">
+    {faqs.map((f) => (
+      <div>
+        <h3 class="font-bold text-neutral-900">{f.q}</h3>
+        <p class="text-neutral-600 leading-relaxed mt-1">{f.a}</p>
+      </div>
+    ))}
+  </div>
+</main>
+</Layout>
