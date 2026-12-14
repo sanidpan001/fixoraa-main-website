@@ -2103,6 +2103,16 @@ export const niches: Niche[] = [
       { name: "Payback", slug: "paybackperiodcalculator", url: "https://calculators.fixoraa.tech/paybackperiodcalculator/", blurb: "Payback period calculator \u2014 simple and discounted" },
       { name: "AvgReturn", slug: "averagereturncalculator", url: "https://calculators.fixoraa.tech/averagereturncalculator/", blurb: "Average return calculator \u2014 arithmetic vs geometric" },
       { name: "CashOrRate", slug: "cashbackorlowinterestcalculator", url: "https://calculators.fixoraa.tech/cashbackorlowinterestcalculator/", blurb: "Cash back or low interest calculator" },
+      { name: "LeaseCar", slug: "autoleasecalculator", url: "https://calculators.fixoraa.tech/autoleasecalculator/", blurb: "Auto lease calculator \u2014 payment, residual and money factor" },
+      { name: "PayoffHome", slug: "mortgagepayoffcalculator", url: "https://calculators.fixoraa.tech/mortgagepayoffcalculator/", blurb: "Mortgage payoff calculator \u2014 extra payments and interest saved" },
+      { name: "AmortHome", slug: "mortgageamortizationcalculator", url: "https://calculators.fixoraa.tech/mortgageamortizationcalculator/", blurb: "Mortgage amortization calculator with full schedule" },
+      { name: "EstateTax", slug: "estatetaxcalculator", url: "https://calculators.fixoraa.tech/estatetaxcalculator/", blurb: "Estate tax calculator \u2014 exemption and estimate" },
+      { name: "MarriageTax", slug: "marriagetaxcalculator", url: "https://calculators.fixoraa.tech/marriagetaxcalculator/", blurb: "Marriage tax calculator \u2014 penalty or bonus" },
+      { name: "SocialSec", slug: "socialsecuritycalculator", url: "https://calculators.fixoraa.tech/socialsecuritycalculator/", blurb: "Social security calculator \u2014 benefit by claim age" },
+      { name: "RothNest", slug: "rothiracalculator", url: "https://calculators.fixoraa.tech/rothiracalculator/", blurb: "Roth IRA calculator \u2014 tax-free growth projection" },
+      { name: "IraNest", slug: "iracalculator", url: "https://calculators.fixoraa.tech/iracalculator/", blurb: "IRA calculator \u2014 growth and deduction estimate" },
+      { name: "CollegeCost", slug: "collegecostcalculator", url: "https://calculators.fixoraa.tech/collegecostcalculator/", blurb: "College cost calculator \u2014 projection and monthly saving" },
+      { name: "RepayMath", slug: "repaymentcalculator", url: "https://calculators.fixoraa.tech/repaymentcalculator/", blurb: "Repayment calculator \u2014 solve payment, term or rate" },
     ],
   },
 ];
@@ -2146,6 +2156,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "autoleasecalculator": "2026-12-14",
+  "mortgagepayoffcalculator": "2026-12-14",
+  "mortgageamortizationcalculator": "2026-12-14",
+  "estatetaxcalculator": "2026-12-14",
+  "marriagetaxcalculator": "2026-12-14",
+  "socialsecuritycalculator": "2026-12-14",
+  "rothiracalculator": "2026-12-14",
+  "iracalculator": "2026-12-14",
+  "collegecostcalculator": "2026-12-14",
+  "repaymentcalculator": "2026-12-14",
   "heloccalculator": "2026-12-14",
   "fhaloancalculator": "2026-12-14",
   "vamortgagecalculator": "2026-12-14",
