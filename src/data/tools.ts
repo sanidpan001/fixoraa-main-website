@@ -2063,6 +2063,16 @@ export const niches: Niche[] = [
       { name: "PowerCalc", slug: "exponentcalculator", url: "https://calculators.fixoraa.tech/exponentcalculator/", blurb: "Exponent calculator \u2014 powers, roots and exponent laws" },
       { name: "AreaFoot", slug: "squarefootagecalculator", url: "https://calculators.fixoraa.tech/squarefootagecalculator/", blurb: "Square footage calculator \u2014 rooms, L-shapes and cost" },
       { name: "ClockCard", slug: "timecardcalculator", url: "https://calculators.fixoraa.tech/timecardcalculator/", blurb: "Time card calculator \u2014 hours, overtime and weekly pay" },
+      { name: "WattBill", slug: "electricitycalculator", url: "https://calculators.fixoraa.tech/electricitycalculator/", blurb: "Electricity calculator \u2014 kWh and bill cost per appliance" },
+      { name: "HorsePower", slug: "horsepowercalculator", url: "https://calculators.fixoraa.tech/horsepowercalculator/", blurb: "Horsepower calculator \u2014 torque, RPM, kW and PS" },
+      { name: "GdpMath", slug: "gdpcalculator", url: "https://calculators.fixoraa.tech/gdpcalculator/", blurb: "GDP calculator \u2014 expenditure, per capita and growth" },
+      { name: "MolarLab", slug: "molaritycalculator", url: "https://calculators.fixoraa.tech/molaritycalculator/", blurb: "Molarity calculator with dilution C1V1=C2V2" },
+      { name: "MolWeight", slug: "molecularweightcalculator", url: "https://calculators.fixoraa.tech/molecularweightcalculator/", blurb: "Molecular weight calculator \u2014 formula parser with element breakdown" },
+      { name: "DivideLong", slug: "longdivisioncalculator", url: "https://calculators.fixoraa.tech/longdivisioncalculator/", blurb: "Long division calculator with step-by-step working" },
+      { name: "PrimeTree", slug: "primefactorizationcalculator", url: "https://calculators.fixoraa.tech/primefactorizationcalculator/", blurb: "Prime factorization calculator with factor tree" },
+      { name: "SciNote", slug: "scientificnotationcalculator", url: "https://calculators.fixoraa.tech/scientificnotationcalculator/", blurb: "Scientific notation calculator \u2014 convert and compute" },
+      { name: "RoundIt", slug: "roundingcalculator", url: "https://calculators.fixoraa.tech/roundingcalculator/", blurb: "Rounding calculator \u2014 decimal places and significant figures" },
+      { name: "BinCalc", slug: "binarycalculator", url: "https://calculators.fixoraa.tech/binarycalculator/", blurb: "Binary calculator \u2014 arithmetic and base conversions" },
     ],
   },
 ];
@@ -2106,6 +2116,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "electricitycalculator": "2026-12-14",
+  "horsepowercalculator": "2026-12-14",
+  "gdpcalculator": "2026-12-14",
+  "molaritycalculator": "2026-12-14",
+  "molecularweightcalculator": "2026-12-14",
+  "longdivisioncalculator": "2026-12-14",
+  "primefactorizationcalculator": "2026-12-14",
+  "scientificnotationcalculator": "2026-12-14",
+  "roundingcalculator": "2026-12-14",
+  "binarycalculator": "2026-12-14",
   "stepupsipcalculator": "2026-12-14",
   "apycalculator": "2026-12-14",
   "stampdutycalculator": "2026-12-14",
