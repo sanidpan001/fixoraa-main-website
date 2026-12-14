@@ -2083,6 +2083,16 @@ export const niches: Niche[] = [
       { name: "BondYield", slug: "bondcalculator", url: "https://calculators.fixoraa.tech/bondcalculator/", blurb: "Bond calculator \u2014 price, current yield and YTM" },
       { name: "AprMath", slug: "aprcalculator", url: "https://calculators.fixoraa.tech/aprcalculator/", blurb: "APR calculator \u2014 true cost with fees" },
       { name: "Commish", slug: "commissioncalculator", url: "https://calculators.fixoraa.tech/commissioncalculator/", blurb: "Commission calculator \u2014 tiers, quota and split" },
+      { name: "PresentVal", slug: "presentvaluecalculator", url: "https://calculators.fixoraa.tech/presentvaluecalculator/", blurb: "Present value calculator \u2014 lump sum and annuity" },
+      { name: "FutureVal", slug: "futurevaluecalculator", url: "https://calculators.fixoraa.tech/futurevaluecalculator/", blurb: "Future value calculator with recurring deposits" },
+      { name: "RateSolve", slug: "interestratecalculator", url: "https://calculators.fixoraa.tech/interestratecalculator/", blurb: "Interest rate calculator \u2014 solve growth and loan rates" },
+      { name: "PayMath", slug: "paymentcalculator", url: "https://calculators.fixoraa.tech/paymentcalculator/", blurb: "Payment calculator \u2014 loan payment and total interest" },
+      { name: "FinCalc", slug: "financecalculator", url: "https://calculators.fixoraa.tech/financecalculator/", blurb: "Finance calculator \u2014 FV, PV, annuity and payment in one" },
+      { name: "AnnuityPay", slug: "annuitypayoutcalculator", url: "https://calculators.fixoraa.tech/annuitypayoutcalculator/", blurb: "Annuity payout calculator with balance chart" },
+      { name: "DebtMerge", slug: "debtconsolidationcalculator", url: "https://calculators.fixoraa.tech/debtconsolidationcalculator/", blurb: "Debt consolidation calculator \u2014 compare and save" },
+      { name: "RefiMath", slug: "refinancecalculator", url: "https://calculators.fixoraa.tech/refinancecalculator/", blurb: "Refinance calculator \u2014 break-even and total cost" },
+      { name: "DownPay", slug: "downpaymentcalculator", url: "https://calculators.fixoraa.tech/downpaymentcalculator/", blurb: "Down payment calculator with PMI threshold" },
+      { name: "EquityHome", slug: "homeequityloancalculator", url: "https://calculators.fixoraa.tech/homeequityloancalculator/", blurb: "Home equity loan calculator \u2014 equity and max borrow" },
     ],
   },
 ];
@@ -2126,6 +2136,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "presentvaluecalculator": "2026-12-14",
+  "futurevaluecalculator": "2026-12-14",
+  "interestratecalculator": "2026-12-14",
+  "paymentcalculator": "2026-12-14",
+  "financecalculator": "2026-12-14",
+  "annuitypayoutcalculator": "2026-12-14",
+  "debtconsolidationcalculator": "2026-12-14",
+  "refinancecalculator": "2026-12-14",
+  "downpaymentcalculator": "2026-12-14",
+  "homeequityloancalculator": "2026-12-14",
   "hexcalculator": "2026-12-14",
   "logcalculator": "2026-12-14",
   "rootcalculator": "2026-12-14",
