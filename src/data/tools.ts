@@ -741,6 +741,11 @@ export const niches: Niche[] = [
       { name: "Redirectly", slug: "redirectgen", url: "https://dev.fixoraa.tech/redirectgen/", blurb: "Redirect generator — create .htaccess and nginx 301 redirect rules from old-to-new URL lists, with loop checks." },
       { name: "CornerCraft", slug: "borderradiusgenerator", url: "https://dev.fixoraa.tech/borderradiusgenerator/", blurb: "CSS border radius generator with blob mode and copy-ready code" },
       { name: "QueryPretty", slug: "sqlformatter", url: "https://dev.fixoraa.tech/sqlformatter/", blurb: "SQL formatter and beautifier online — free, private, instant" },
+      { name: "Base64 Decode", slug: "base64decode", url: "https://dev.fixoraa.tech/base64decode/", blurb: "Paste your text and get the result instantly." },
+      { name: "Base64 Encode", slug: "base64encode", url: "https://dev.fixoraa.tech/base64encode/", blurb: "Paste your text and get the result instantly." },
+      { name: "Download Time", slug: "downloadtime", url: "https://dev.fixoraa.tech/downloadtime/", blurb: "Enter file size and internet speed and get the answer instantly." },
+      { name: "Random Color", slug: "randomcolor", url: "https://dev.fixoraa.tech/randomcolor/", blurb: "Generate a random colour with its hex code and a live swatch." },
+      { name: "Video File Size", slug: "videofilesize", url: "https://dev.fixoraa.tech/videofilesize/", blurb: "Enter bitrate and duration and get the answer instantly." },
     ],
   },
   // ── Date & Time ──────────────────────────────────────────────────────
@@ -2226,6 +2231,11 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "base64decode": "2026-12-15",
+  "base64encode": "2026-12-15",
+  "downloadtime": "2026-12-15",
+  "randomcolor": "2026-12-15",
+  "videofilesize": "2026-12-15",
   "colormatch": "2026-12-15",
   "blankgone": "2026-12-15",
   "pdftohtml": "2026-12-15",
