@@ -370,6 +370,7 @@ export const niches: Niche[] = [
       { name: "TiffForge", slug: "jpgtotiff", url: "https://image.fixoraa.tech/jpgtotiff/", blurb: "Convert JPG images to TIFF, including multi-page TIFF files" },
       { name: "TiffWorks", slug: "pngtotiff", url: "https://image.fixoraa.tech/pngtotiff/", blurb: "Convert PNG to TIFF for print and archiving" },
       { name: "BarMint", slug: "barcodegenerator", url: "https://image.fixoraa.tech/barcodegenerator/", blurb: "Generate EAN-13, UPC and Code 128 barcodes free, bulk included" },
+      { name: "Color Match Game", slug: "colormatch", url: "https://image.fixoraa.tech/colormatch/", blurb: "Does the word match the ink colour? Ten fast rounds to test your brain." },
     ],
   },
   // ── PDF Tools ────────────────────────────────────────────────────────
@@ -2225,6 +2226,7 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "colormatch": "2026-12-15",
   "blankgone": "2026-12-15",
   "pdftohtml": "2026-12-15",
   "mdtopdf": "2026-12-15",
