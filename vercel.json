@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/sitemap.xml",
-      "destination": "/sitemap-index.xml",
+      "destination": "/sitemaps.xml",
       "permanent": true
     }
   ]
