@@ -306,6 +306,8 @@ export const niches: Niche[] = [
       { name: "Water Cost Calculator", slug: "watercost", url: "https://finance.fixoraa.tech/watercost/", blurb: "Enter water used and rate and get the answer instantly." },
       { name: "Weekend Pay Calculator", slug: "weekendpay", url: "https://finance.fixoraa.tech/weekendpay/", blurb: "Enter weekend hours and rate and get the answer instantly." },
       { name: "Weekly Budget Calculator", slug: "weeklybudget", url: "https://finance.fixoraa.tech/weeklybudget/", blurb: "Enter monthly budget and get the answer instantly." },
+      { name: "CardTrap", slug: "creditcardinterest", url: "https://finance.fixoraa.tech/creditcardinterest/", blurb: "Credit card minimum due interest calculator — see the true cost of paying only the minimum." },
+      { name: "SlipCraft", slug: "salaryslip", url: "https://finance.fixoraa.tech/salaryslip/", blurb: "Free salary slip generator for India with PF, ESI and printable payslip." },
     ],
   },
   // ── Image Tools ──────────────────────────────────────────────────────
@@ -1839,6 +1841,7 @@ export const niches: Niche[] = [
       { name: "Tree Count Calculator", slug: "treecount", url: "https://fun.fixoraa.tech/treecount/", blurb: "Enter area and tree spacing and get the answer instantly." },
       { name: "Ventilation Rate Calculator", slug: "ventilationrate", url: "https://fun.fixoraa.tech/ventilationrate/", blurb: "Enter room volume and air changes and get the answer instantly." },
       { name: "Water for Plants Calculator", slug: "waterplants", url: "https://fun.fixoraa.tech/waterplants/", blurb: "Enter pot count and water per pot and get the answer instantly." },
+      { name: "WordHunt", slug: "wordsearch", url: "https://fun.fixoraa.tech/wordsearch/", blurb: "Word search puzzle generator — custom words, printable puzzle with answer key." },
     ],
   },
   // ── Converters ───────────────────────────────────────────────────────
@@ -2428,6 +2431,7 @@ export const niches: Niche[] = [
       { name: "InterestMath", slug: "interestcalculator", url: "https://calculators.fixoraa.tech/interestcalculator/", blurb: "Interest calculator \u2014 simple vs compound and APY" },
       { name: "ExamAge", slug: "examagecalculator", url: "https://calculators.fixoraa.tech/examagecalculator/", blurb: "Exam age calculator \u2014 eligibility by cut-off date" },
       { name: "IndiaBmi", slug: "indianbmicalculator", url: "https://calculators.fixoraa.tech/indianbmicalculator/", blurb: "Indian BMI calculator with Asian cut-offs" },
+      { name: "WattBackup", slug: "inverterbackup", url: "https://calculators.fixoraa.tech/inverterbackup/", blurb: "Inverter battery backup time calculator — load, Ah and VA sizing for Indian homes." },
     ],
   },
 ];
@@ -4284,6 +4288,10 @@ export const newTools: Record<string, string> = {
   "writinggoal": "2026-11-02",
   "yogapose": "2026-11-02",
   "zipperlength": "2026-11-02",
+  "inverterbackup": "2026-12-28",
+  "creditcardinterest": "2026-12-28",
+  "salaryslip": "2026-12-28",
+  "wordsearch": "2026-12-28",
 };
 
 
