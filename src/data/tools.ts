@@ -308,6 +308,7 @@ export const niches: Niche[] = [
       { name: "Weekly Budget Calculator", slug: "weeklybudget", url: "https://finance.fixoraa.tech/weeklybudget/", blurb: "Enter monthly budget and get the answer instantly." },
       { name: "CardTrap", slug: "creditcardinterest", url: "https://finance.fixoraa.tech/creditcardinterest/", blurb: "Credit card minimum due interest calculator — see the true cost of paying only the minimum." },
       { name: "SlipCraft", slug: "salaryslip", url: "https://finance.fixoraa.tech/salaryslip/", blurb: "Free salary slip generator for India with PF, ESI and printable payslip." },
+      { name: "StatementSheet", slug: "bankstatementtoexcel", url: "https://finance.fixoraa.tech/bankstatementtoexcel/", blurb: "Convert bank statement PDF to Excel/CSV privately in your browser." },
     ],
   },
   // ── Image Tools ──────────────────────────────────────────────────────
@@ -401,6 +402,9 @@ export const niches: Niche[] = [
       { name: "TiffWorks", slug: "pngtotiff", url: "https://image.fixoraa.tech/pngtotiff/", blurb: "Convert PNG to TIFF for print and archiving" },
       { name: "BarMint", slug: "barcodegenerator", url: "https://image.fixoraa.tech/barcodegenerator/", blurb: "Generate EAN-13, UPC and Code 128 barcodes free, bulk included" },
       { name: "Color Match Game", slug: "colormatch", url: "https://image.fixoraa.tech/colormatch/", blurb: "Does the word match the ink colour? Ten fast rounds to test your brain." },
+      { name: "ExamPhoto Resizer", slug: "examphotoresizer", url: "https://image.fixoraa.tech/examphotoresizer/", blurb: "Resize exam photo & signature for SSC, UPSC, IBPS and NEET forms." },
+      { name: "KBBoost", slug: "increaseimagekb", url: "https://image.fixoraa.tech/increaseimagekb/", blurb: "Increase image size in KB to meet minimum upload limits." },
+      { name: "SignClear", slug: "signaturebgremover", url: "https://image.fixoraa.tech/signaturebgremover/", blurb: "Remove signature background and download a transparent PNG." },
     ],
   },
   // ── PDF Tools ────────────────────────────────────────────────────────
@@ -474,6 +478,8 @@ export const niches: Niche[] = [
       { name: "DocuMeta", slug: "documeta", url: "https://pdf.fixoraa.tech/documeta/", blurb: "View and edit PDF info and metadata" },
       { name: "FieldFill", slug: "fieldfill", url: "https://pdf.fixoraa.tech/fieldfill/", blurb: "Fill fillable PDF forms & save them filled" },
       { name: "ListenPDF", slug: "pdftospeech", url: "https://pdf.fixoraa.tech/pdftospeech/", blurb: "Listen to any PDF read aloud — free text to speech, no upload" },
+      { name: "PageDrop", slug: "deletepdfpages", url: "https://pdf.fixoraa.tech/deletepdfpages/", blurb: "Delete unwanted pages from a PDF, free and private." },
+      { name: "PagePick", slug: "extractpdfpages", url: "https://pdf.fixoraa.tech/extractpdfpages/", blurb: "Extract selected pages from a PDF into a new file." },
     ],
   },
   // ── Text Tools ───────────────────────────────────────────────────────
@@ -608,6 +614,8 @@ export const niches: Niche[] = [
       { name: "Uppercase Text", slug: "uppercasetext", url: "https://text.fixoraa.tech/uppercasetext/", blurb: "Paste your text and get the result instantly." },
       { name: "Vowel Counter", slug: "vowelcounter", url: "https://text.fixoraa.tech/vowelcounter/", blurb: "Paste your text and get the result instantly." },
       { name: "Word Counter", slug: "wordcounter", url: "https://text.fixoraa.tech/wordcounter/", blurb: "Paste your text and get the result instantly." },
+      { name: "InkScript", slug: "texttohandwriting", url: "https://text.fixoraa.tech/texttohandwriting/", blurb: "Convert typed text into realistic handwriting on paper." },
+      { name: "Lipantar", slug: "hinglishtohindi", url: "https://text.fixoraa.tech/hinglishtohindi/", blurb: "Convert Hinglish (Roman) text to Hindi Devanagari instantly." },
     ],
   },
   // ── Developer Tools ──────────────────────────────────────────────────
@@ -2269,6 +2277,8 @@ export const niches: Niche[] = [
       { name: "WebmPeel — WebM to MP3", slug: "webmtomp3", url: "https://video.fixoraa.tech/webmtomp3/", blurb: "Re-encode the Opus or Vorbis audio inside your WebM to MP3 at 128, 192 or 320 kbps" },
       { name: "WavPeel — MP4 to WAV", slug: "mp4towav", url: "https://video.fixoraa.tech/mp4towav/", blurb: "Extract the audio from any MP4 as uncompressed PCM 16-bit WAV at 44.1 kHz" },
       { name: "GifWebm — GIF to WebM", slug: "giftowebm", url: "https://video.fixoraa.tech/giftowebm/", blurb: "VP8 WebM files up to 90% smaller than GIF, right in your browser" },
+      { name: "MergeVideo", slug: "mergevideo", url: "https://video.fixoraa.tech/mergevideo/", blurb: "Join multiple videos into one MP4, free in your browser." },
+      { name: "SubBurn", slug: "addsubtitles", url: "https://video.fixoraa.tech/addsubtitles/", blurb: "Burn SRT subtitles into your MP4 video permanently." },
     ],
   },
   {
@@ -4292,6 +4302,16 @@ export const newTools: Record<string, string> = {
   "creditcardinterest": "2026-12-28",
   "salaryslip": "2026-12-28",
   "wordsearch": "2026-12-28",
+  "bankstatementtoexcel": "2026-12-29",
+  "examphotoresizer": "2026-12-29",
+  "increaseimagekb": "2026-12-29",
+  "signaturebgremover": "2026-12-29",
+  "deletepdfpages": "2026-12-29",
+  "extractpdfpages": "2026-12-29",
+  "texttohandwriting": "2026-12-29",
+  "hinglishtohindi": "2026-12-29",
+  "mergevideo": "2026-12-29",
+  "addsubtitles": "2026-12-29",
 };
 
 
