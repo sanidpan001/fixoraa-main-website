@@ -405,6 +405,12 @@ export const niches: Niche[] = [
       { name: "ExamPhoto Resizer", slug: "examphotoresizer", url: "https://image.fixoraa.tech/examphotoresizer/", blurb: "Resize exam photo & signature for SSC, UPSC, IBPS and NEET forms." },
       { name: "KBBoost", slug: "increaseimagekb", url: "https://image.fixoraa.tech/increaseimagekb/", blurb: "Increase image size in KB to meet minimum upload limits." },
       { name: "SignClear", slug: "signaturebgremover", url: "https://image.fixoraa.tech/signaturebgremover/", blurb: "Remove signature background and download a transparent PNG." },
+      { name: "JoinSign Photo", slug: "photosignaturejoiner", url: "https://image.fixoraa.tech/photosignaturejoiner/", blurb: "Join photo and signature into one image for exam and application forms." },
+      { name: "WebPFlip", slug: "webptojpg", url: "https://image.fixoraa.tech/webptojpg/", blurb: "Convert WebP images to JPG or PNG in bulk, free in your browser." },
+      { name: "CardCrop ID", slug: "idcardcropper", url: "https://image.fixoraa.tech/idcardcropper/", blurb: "Crop Aadhaar, PAN and ID cards to JPG or a true-size A4 PDF." },
+      { name: "NameStamp Photo", slug: "nameonphoto", url: "https://image.fixoraa.tech/nameonphoto/", blurb: "Add name and date of photo below your photo for exam forms." },
+      { name: "BulkSlim Images", slug: "bulkimagecompressor", url: "https://image.fixoraa.tech/bulkimagecompressor/", blurb: "Compress many images at once and download them as one ZIP." },
+      { name: "ThumbGrab", slug: "thumbnaildownloader", url: "https://image.fixoraa.tech/thumbnaildownloader/", blurb: "Download YouTube thumbnails in HD and every available size." },
     ],
   },
   // ── PDF Tools ────────────────────────────────────────────────────────
@@ -480,6 +486,8 @@ export const niches: Niche[] = [
       { name: "ListenPDF", slug: "pdftospeech", url: "https://pdf.fixoraa.tech/pdftospeech/", blurb: "Listen to any PDF read aloud — free text to speech, no upload" },
       { name: "PageDrop", slug: "deletepdfpages", url: "https://pdf.fixoraa.tech/deletepdfpages/", blurb: "Delete unwanted pages from a PDF, free and private." },
       { name: "PagePick", slug: "extractpdfpages", url: "https://pdf.fixoraa.tech/extractpdfpages/", blurb: "Extract selected pages from a PDF into a new file." },
+      { name: "PageMark PDF", slug: "pdfheaderfooter", url: "https://pdf.fixoraa.tech/pdfheaderfooter/", blurb: "Add header, footer and page numbers to a PDF, free and private." },
+      { name: "SizeSplit PDF", slug: "splitpdfbysize", url: "https://pdf.fixoraa.tech/splitpdfbysize/", blurb: "Split a PDF into parts by file size for email and upload limits." },
     ],
   },
   // ── Text Tools ───────────────────────────────────────────────────────
@@ -4312,6 +4320,14 @@ export const newTools: Record<string, string> = {
   "hinglishtohindi": "2026-12-29",
   "mergevideo": "2026-12-29",
   "addsubtitles": "2026-12-29",
+  "pdfheaderfooter": "2026-12-30",
+  "splitpdfbysize": "2026-12-30",
+  "photosignaturejoiner": "2026-12-30",
+  "webptojpg": "2026-12-30",
+  "idcardcropper": "2026-12-30",
+  "nameonphoto": "2026-12-30",
+  "bulkimagecompressor": "2026-12-30",
+  "thumbnaildownloader": "2026-12-30",
 };
 
 
