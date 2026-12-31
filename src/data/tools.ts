@@ -310,6 +310,11 @@ export const niches: Niche[] = [
       { name: "SlipCraft", slug: "salaryslip", url: "https://finance.fixoraa.tech/salaryslip/", blurb: "Free salary slip generator for India with PF, ESI and printable payslip." },
       { name: "StatementSheet", slug: "bankstatementtoexcel", url: "https://finance.fixoraa.tech/bankstatementtoexcel/", blurb: "Convert bank statement PDF to Excel/CSV privately in your browser." },
       { name: "NpsPath", slug: "npscalculator", url: "https://finance.fixoraa.tech/npscalculator/", blurb: "NPS calculator for India — corpus, 60% lumpsum and monthly pension estimate." },
+      { name: "RdNest", slug: "rdcalculator", url: "https://finance.fixoraa.tech/rdcalculator/", blurb: "RD calculator for India — monthly deposit maturity value with interest split." },
+      { name: "LumpGrow", slug: "lumpsumcalculator", url: "https://finance.fixoraa.tech/lumpsumcalculator/", blurb: "Lumpsum calculator — one-time investment growth value with total gains." },
+      { name: "PayEstimate", slug: "8thpaycommissioncalculator", url: "https://finance.fixoraa.tech/8thpaycommissioncalculator/", blurb: "8th Pay Commission calculator — estimated new basic pay and pension (estimate only)." },
+      { name: "TaxSaver80C", slug: "80ctaxsavingcalculator", url: "https://finance.fixoraa.tech/80ctaxsavingcalculator/", blurb: "80C tax saving calculator — eligible deduction, tax saved and unused gap." },
+      { name: "PrepaySave", slug: "loanprepaymentcalculator", url: "https://finance.fixoraa.tech/loanprepaymentcalculator/", blurb: "Loan prepayment calculator — interest saved when you prepay your loan." },
     ],
   },
   // ── Image Tools ──────────────────────────────────────────────────────
@@ -787,6 +792,9 @@ export const niches: Niche[] = [
       { name: "Download Time", slug: "downloadtime", url: "https://dev.fixoraa.tech/downloadtime/", blurb: "Enter file size and internet speed and get the answer instantly." },
       { name: "Random Color", slug: "randomcolor", url: "https://dev.fixoraa.tech/randomcolor/", blurb: "Generate a random colour with its hex code and a live swatch." },
       { name: "Video File Size", slug: "videofilesize", url: "https://dev.fixoraa.tech/videofilesize/", blurb: "Enter bitrate and duration and get the answer instantly." },
+      { name: "HtmlTidy", slug: "htmlformatter", url: "https://dev.fixoraa.tech/htmlformatter/", blurb: "HTML formatter and minifier — beautify messy HTML code free." },
+      { name: "CssTidy", slug: "cssformatter", url: "https://dev.fixoraa.tech/cssformatter/", blurb: "CSS formatter and minifier — beautify stylesheets free." },
+      { name: "XmlTidy", slug: "xmlformatter", url: "https://dev.fixoraa.tech/xmlformatter/", blurb: "XML formatter and validator — beautify and check XML free." },
     ],
   },
   // ── Date & Time ──────────────────────────────────────────────────────
@@ -2458,6 +2466,8 @@ export const niches: Niche[] = [
       { name: "ExamAge", slug: "examagecalculator", url: "https://calculators.fixoraa.tech/examagecalculator/", blurb: "Exam age calculator \u2014 eligibility by cut-off date" },
       { name: "IndiaBmi", slug: "indianbmicalculator", url: "https://calculators.fixoraa.tech/indianbmicalculator/", blurb: "Indian BMI calculator with Asian cut-offs" },
       { name: "WattBackup", slug: "inverterbackup", url: "https://calculators.fixoraa.tech/inverterbackup/", blurb: "Inverter battery backup time calculator — load, Ah and VA sizing for Indian homes." },
+      { name: "FracSolve", slug: "fractioncalculator", url: "https://calculators.fixoraa.tech/fractioncalculator/", blurb: "Fraction calculator — add, subtract, multiply and divide with steps." },
+      { name: "StatSpread", slug: "standarddeviationcalculator", url: "https://calculators.fixoraa.tech/standarddeviationcalculator/", blurb: "Standard deviation calculator — mean, variance and step-by-step working." },
     ],
   },
 ];
@@ -2501,6 +2511,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "rdcalculator": "2027-01-01",
+  "lumpsumcalculator": "2027-01-01",
+  "8thpaycommissioncalculator": "2027-01-01",
+  "80ctaxsavingcalculator": "2027-01-01",
+  "loanprepaymentcalculator": "2027-01-01",
+  "fractioncalculator": "2027-01-01",
+  "standarddeviationcalculator": "2027-01-01",
+  "htmlformatter": "2027-01-01",
+  "cssformatter": "2027-01-01",
+  "xmlformatter": "2027-01-01",
   "absenteeismrate": "2026-12-15",
   "abundantcheck": "2026-12-15",
   "accelerationcalc": "2026-12-15",
