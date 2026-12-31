@@ -309,6 +309,7 @@ export const niches: Niche[] = [
       { name: "CardTrap", slug: "creditcardinterest", url: "https://finance.fixoraa.tech/creditcardinterest/", blurb: "Credit card minimum due interest calculator — see the true cost of paying only the minimum." },
       { name: "SlipCraft", slug: "salaryslip", url: "https://finance.fixoraa.tech/salaryslip/", blurb: "Free salary slip generator for India with PF, ESI and printable payslip." },
       { name: "StatementSheet", slug: "bankstatementtoexcel", url: "https://finance.fixoraa.tech/bankstatementtoexcel/", blurb: "Convert bank statement PDF to Excel/CSV privately in your browser." },
+      { name: "NpsPath", slug: "npscalculator", url: "https://finance.fixoraa.tech/npscalculator/", blurb: "NPS calculator for India — corpus, 60% lumpsum and monthly pension estimate." },
     ],
   },
   // ── Image Tools ──────────────────────────────────────────────────────
@@ -2287,6 +2288,13 @@ export const niches: Niche[] = [
       { name: "GifWebm — GIF to WebM", slug: "giftowebm", url: "https://video.fixoraa.tech/giftowebm/", blurb: "VP8 WebM files up to 90% smaller than GIF, right in your browser" },
       { name: "MergeVideo", slug: "mergevideo", url: "https://video.fixoraa.tech/mergevideo/", blurb: "Join multiple videos into one MP4, free in your browser." },
       { name: "SubBurn", slug: "addsubtitles", url: "https://video.fixoraa.tech/addsubtitles/", blurb: "Burn SRT subtitles into your MP4 video permanently." },
+      { name: "FrameFit", slug: "cropvideo", url: "https://video.fixoraa.tech/cropvideo/", blurb: "Crop video to 9:16, 1:1, 4:5 or 16:9 for Reels and Shorts, free in your browser." },
+      { name: "TurnClip", slug: "rotatevideo", url: "https://video.fixoraa.tech/rotatevideo/", blurb: "Rotate or flip a sideways video upright, free in your browser." },
+      { name: "ReelText", slug: "addtexttovideo", url: "https://video.fixoraa.tech/addtexttovideo/", blurb: "Add styled text captions to a video, free in your browser." },
+      { name: "LogoStamp", slug: "videowatermark", url: "https://video.fixoraa.tech/videowatermark/", blurb: "Add a logo or text watermark to a video, free in your browser." },
+      { name: "GifMotion", slug: "giftomp4", url: "https://video.fixoraa.tech/giftomp4/", blurb: "Convert a GIF to an MP4 video, free in your browser." },
+      { name: "Rewindly", slug: "reversevideo", url: "https://video.fixoraa.tech/reversevideo/", blurb: "Reverse a video and save it as MP4, free in your browser." },
+      { name: "SlideReel", slug: "imagestovideo", url: "https://video.fixoraa.tech/imagestovideo/", blurb: "Turn photos into a slideshow video, free in your browser." },
     ],
   },
   {
@@ -4328,6 +4336,14 @@ export const newTools: Record<string, string> = {
   "nameonphoto": "2026-12-30",
   "bulkimagecompressor": "2026-12-30",
   "thumbnaildownloader": "2026-12-30",
+  "cropvideo": "2026-12-31",
+  "rotatevideo": "2026-12-31",
+  "addtexttovideo": "2026-12-31",
+  "videowatermark": "2026-12-31",
+  "giftomp4": "2026-12-31",
+  "reversevideo": "2026-12-31",
+  "imagestovideo": "2026-12-31",
+  "npscalculator": "2026-12-31",
 };
 
 
