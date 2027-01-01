@@ -315,6 +315,8 @@ export const niches: Niche[] = [
       { name: "PayEstimate", slug: "8thpaycommissioncalculator", url: "https://finance.fixoraa.tech/8thpaycommissioncalculator/", blurb: "8th Pay Commission calculator — estimated new basic pay and pension (estimate only)." },
       { name: "TaxSaver80C", slug: "80ctaxsavingcalculator", url: "https://finance.fixoraa.tech/80ctaxsavingcalculator/", blurb: "80C tax saving calculator — eligible deduction, tax saved and unused gap." },
       { name: "PrepaySave", slug: "loanprepaymentcalculator", url: "https://finance.fixoraa.tech/loanprepaymentcalculator/", blurb: "Loan prepayment calculator — interest saved when you prepay your loan." },
+      { name: "GoldBill", slug: "goldpricecalculator", url: "https://finance.fixoraa.tech/goldpricecalculator/", blurb: "Gold price calculator — jewellery bill with making charges, wastage and GST." },
+      { name: "LeavePay", slug: "leaveencashmentcalculator", url: "https://finance.fixoraa.tech/leaveencashmentcalculator/", blurb: "Leave encashment calculator — Basic + DA leave payout estimate." },
     ],
   },
   // ── Image Tools ──────────────────────────────────────────────────────
@@ -630,6 +632,8 @@ export const niches: Niche[] = [
       { name: "Word Counter", slug: "wordcounter", url: "https://text.fixoraa.tech/wordcounter/", blurb: "Paste your text and get the result instantly." },
       { name: "InkScript", slug: "texttohandwriting", url: "https://text.fixoraa.tech/texttohandwriting/", blurb: "Convert typed text into realistic handwriting on paper." },
       { name: "Lipantar", slug: "hinglishtohindi", url: "https://text.fixoraa.tech/hinglishtohindi/", blurb: "Convert Hinglish (Roman) text to Hindi Devanagari instantly." },
+      { name: "EchoText", slug: "textrepeater", url: "https://text.fixoraa.tech/textrepeater/", blurb: "Text repeater — repeat text online free, copy and download." },
+      { name: "FocusRead", slug: "bionicreading", url: "https://text.fixoraa.tech/bionicreading/", blurb: "Bionic reading converter — bold fixation text online free." },
     ],
   },
   // ── Developer Tools ──────────────────────────────────────────────────
@@ -795,6 +799,11 @@ export const niches: Niche[] = [
       { name: "HtmlTidy", slug: "htmlformatter", url: "https://dev.fixoraa.tech/htmlformatter/", blurb: "HTML formatter and minifier — beautify messy HTML code free." },
       { name: "CssTidy", slug: "cssformatter", url: "https://dev.fixoraa.tech/cssformatter/", blurb: "CSS formatter and minifier — beautify stylesheets free." },
       { name: "XmlTidy", slug: "xmlformatter", url: "https://dev.fixoraa.tech/xmlformatter/", blurb: "XML formatter and validator — beautify and check XML free." },
+      { name: "CodeShot", slug: "codetoimage", url: "https://dev.fixoraa.tech/codetoimage/", blurb: "Code to image converter — beautiful code screenshots as PNG." },
+      { name: "PromptCraft", slug: "promptbuilder", url: "https://dev.fixoraa.tech/promptbuilder/", blurb: "AI prompt builder — structured prompts in seconds." },
+      { name: "MarkPad", slug: "markdowneditor", url: "https://dev.fixoraa.tech/markdowneditor/", blurb: "Markdown editor — live preview, copy HTML, download .md." },
+      { name: "FlowSketch", slug: "mermaideditor", url: "https://dev.fixoraa.tech/mermaideditor/", blurb: "Mermaid diagram editor — flowcharts from code, SVG export." },
+      { name: "TokenTally", slug: "llmcostcalculator", url: "https://dev.fixoraa.tech/llmcostcalculator/", blurb: "LLM API cost calculator — token spend per month in USD and INR." },
     ],
   },
   // ── Date & Time ──────────────────────────────────────────────────────
@@ -2237,6 +2246,7 @@ export const niches: Niche[] = [
       { name: "Wave Period Calculator", slug: "waveperiod", url: "https://study.fixoraa.tech/waveperiod/", blurb: "Enter frequency and get the answer instantly." },
       { name: "Work Calculator", slug: "workcalc", url: "https://study.fixoraa.tech/workcalc/", blurb: "Enter force and distance and get the answer instantly." },
       { name: "Young Modulus Calculator", slug: "youngmodulus", url: "https://study.fixoraa.tech/youngmodulus/", blurb: "Enter force, length, area, and extension and get the answer instantly." },
+      { name: "SimCheck", slug: "plagiarismchecker", url: "https://study.fixoraa.tech/plagiarismchecker/", blurb: "Plagiarism checker — compare two texts for phrase similarity." },
     ],
   },
   // ── Video Tools ──────────────────────────────────────────────────────
@@ -2511,6 +2521,16 @@ export const totalTools: number = allTools.length;
 //  than ~10 days can be deleted on any later edit; they do nothing then.
 // ───────────────────────────────────────────────────────────────────────
 export const newTools: Record<string, string> = {
+  "goldpricecalculator": "2027-01-01",
+  "leaveencashmentcalculator": "2027-01-01",
+  "codetoimage": "2027-01-01",
+  "promptbuilder": "2027-01-01",
+  "markdowneditor": "2027-01-01",
+  "mermaideditor": "2027-01-01",
+  "llmcostcalculator": "2027-01-01",
+  "plagiarismchecker": "2027-01-01",
+  "textrepeater": "2027-01-01",
+  "bionicreading": "2027-01-01",
   "rdcalculator": "2026-12-31",
   "lumpsumcalculator": "2026-12-31",
   "8thpaycommissioncalculator": "2026-12-31",
